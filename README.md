@@ -69,7 +69,7 @@ communities, with its objective, is in
 
 ### 4. Information, description length and sampling
 
-- [ ] Shannon (1948), [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb00917.x)
+- [ ] Shannon (1948), [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x)
 - [ ] Hastings (1970), [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97)
 - [ ] Rissanen (1978), [Modeling by shortest data description](https://doi.org/10.1016/0005-1098(78)90005-5)
 

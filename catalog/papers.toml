@@ -215,10 +215,11 @@ order = 1
 authors = "Shannon"
 year = "1948"
 title = "A mathematical theory of communication"
-url = "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+url = "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
 kind = "theory"
 root = "Shannon1948"
 status = "todo"
+note = "Bell System Technical Journal 27, in two installments: July 1948 (no. 3, pp. 379-423, Parts I and II) and October 1948 (no. 4, pp. 623-656, Parts III to V, doi 10.1002/j.1538-7305.1948.tb00917.x)."
 
 [[paper]]
 id = "hastings1970"
