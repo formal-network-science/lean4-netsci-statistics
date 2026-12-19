@@ -1,0 +1,430 @@
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: the identifiability
+# of network models, the consistency of their estimators, detectability thresholds and minimax
+# rates. It has no families yet: the maintainer chooses them with its first papers.
+#
+# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# here.
+#
+# Fields of a paper:
+#   id          the repository is lean4-<id>: the method's name in lower case when the paper names
+#               one, otherwise first author and year, with a keyword when two papers would share it
+#   family      the [[family]] it belongs to (each paper is in exactly one)
+#   order       its place in the family, by year
+#   short       the method's name, when it has one
+#   kind        "theory" (a structural, limit or complexity theorem), "theory+algorithm",
+#               "theory+method", "method", "empirical" (a study of methods on data, with definitions
+#               or claims worth formalizing), "method+empirical", "theory+empirical", or "survey" (a
+#               synthesis of a field or a problem: its results, methods and open questions)
+#   root        the Lean package, the root of its code and, by default, the paper's name: the
+#               method's name, otherwise first author and year (lean4-netsci's
+#               docs/CONVENTIONS.md, Section 2); for papers that share a repository, the topic's
+#   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
+#   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
+#               "in-progress" (its repository exists), or "formalized"
+#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
+#               share a repository (CONVENTIONS, Section 3)
+#   commit      for a formalized paper: the commit that other repositories require
+#   uses        other hubs whose library its formalization requires, besides this one
+#   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known
+#               before the paper's inventory; its Phase 1 completes the list here
+#   covered_by  what is already formalized, and where
+#   note        anything else
+#   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Stochastic block models and their likelihoods"
+priority = "highest"
+
+[[family]]
+id = 2
+title = "Bayesian inference and description length of stochastic block models"
+
+[[family]]
+id = 3
+title = "Algorithms of stochastic block model inference"
+
+[[family]]
+id = 4
+title = "Generation of networks with given degrees and block structure"
+
+[[family]]
+id = 5
+title = "Quality of fit of stochastic block models"
+
+[[family]]
+id = 6
+title = "Connectivity of communities"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Stochastic block models and their likelihoods
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "holland1983"
+family = 1
+order = 1
+authors = "Holland, Laskey, Leinhardt"
+year = "1983"
+title = "Stochastic blockmodels: First steps"
+url = "https://doi.org/10.1016/0378-8733(83)90021-7"
+kind = "theory"
+root = "Sbm"
+paper = "Holland1983"
+repo = "lean4-sbm"
+status = "todo"
+
+[[paper]]
+id = "karrer2011"
+family = 1
+order = 2
+authors = "Karrer, Newman"
+year = "2011"
+title = "Stochastic blockmodels and community structure in networks"
+url = "https://doi.org/10.1103/PhysRevE.83.016107"
+kind = "theory+method"
+root = "Sbm"
+paper = "Karrer2011"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "peixoto2012"
+family = 1
+order = 3
+authors = "Peixoto"
+year = "2012"
+title = "Entropy of stochastic blockmodel ensembles"
+url = "https://doi.org/10.1103/PhysRevE.85.056122"
+kind = "theory"
+root = "Sbm"
+paper = "Peixoto2012"
+repo = "lean4-sbm"
+status = "in-progress"
+starred = true
+note = "The formalization of lean4-sbm starts here, with Section III A, Equations (1) and (2)."
+
+# ---------------------------------------------------------------------------------------------
+# 2. Bayesian inference and description length of stochastic block models
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "peixoto2013"
+family = 2
+order = 1
+authors = "Peixoto"
+year = "2013"
+title = "Parsimonious Module Inference in Large Networks"
+url = "https://doi.org/10.1103/PhysRevLett.110.148701"
+kind = "theory+method"
+root = "Sbm"
+paper = "Peixoto2013"
+repo = "lean4-sbm"
+status = "todo"
+builds_on = ["peixoto2012"]
+
+[[paper]]
+id = "peixoto2014-hierarchical"
+family = 2
+order = 2
+authors = "Peixoto"
+year = "2014"
+title = "Hierarchical Block Structures and High-Resolution Model Selection in Large Networks"
+url = "https://doi.org/10.1103/PhysRevX.4.011047"
+kind = "theory+method"
+root = "Sbm"
+paper = "Peixoto2014Hierarchical"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+builds_on = ["peixoto2013"]
+
+[[paper]]
+id = "peixoto2017"
+family = 2
+order = 3
+authors = "Peixoto"
+year = "2017"
+title = "Nonparametric Bayesian inference of the microcanonical stochastic block model"
+url = "https://doi.org/10.1103/PhysRevE.95.012317"
+kind = "theory+method"
+root = "Sbm"
+paper = "Peixoto2017"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+note = "Its microcanonical degree-corrected model generates multigraphs, with self-loops and parallel edges, also when the observed network is simple."
+
+[[paper]]
+id = "peixoto2019"
+family = 2
+order = 4
+authors = "Peixoto"
+year = "2019"
+title = "Bayesian Stochastic Blockmodeling"
+url = "https://doi.org/10.1002/9781119483298.ch11"
+kind = "survey"
+root = "Sbm"
+paper = "Peixoto2019"
+repo = "lean4-sbm"
+status = "todo"
+note = "A chapter of Advances in Network Clustering and Blockmodeling (Wiley, 2019), pp. 289-332."
+
+[[paper]]
+id = "zhang2020"
+family = 2
+order = 5
+authors = "Zhang, Peixoto"
+year = "2020"
+title = "Statistical inference of assortative community structures"
+url = "https://doi.org/10.1103/PhysRevResearch.2.043271"
+kind = "theory+method"
+root = "Sbm"
+paper = "Zhang2020"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "peixoto2020-latent-poisson"
+family = 2
+order = 6
+authors = "Peixoto"
+year = "2020"
+title = "Latent Poisson models for networks with heterogeneous density"
+url = "https://doi.org/10.1103/PhysRevE.102.012309"
+kind = "theory+method"
+root = "Sbm"
+paper = "Peixoto2020LatentPoisson"
+repo = "lean4-sbm"
+status = "todo"
+
+[[paper]]
+id = "peixoto2023"
+family = 2
+order = 7
+authors = "Peixoto, Kirkley"
+year = "2023"
+title = "Implicit models, latent compression, intrinsic biases, and cheap lunches in community detection"
+url = "https://doi.org/10.1103/PhysRevE.108.024309"
+kind = "theory"
+root = "Sbm"
+paper = "Peixoto2023"
+repo = "lean4-sbm"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Algorithms of stochastic block model inference
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "peixoto2014-efficient"
+family = 3
+order = 1
+authors = "Peixoto"
+year = "2014"
+title = "Efficient Monte Carlo and greedy heuristic for the inference of stochastic block models"
+url = "https://doi.org/10.1103/PhysRevE.89.012804"
+kind = "method"
+root = "Sbm"
+paper = "Peixoto2014Efficient"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "peixoto2020-merge-split"
+family = 3
+order = 2
+authors = "Peixoto"
+year = "2020"
+title = "Merge-split Markov chain Monte Carlo for community detection"
+url = "https://doi.org/10.1103/PhysRevE.102.012305"
+kind = "method"
+root = "Sbm"
+paper = "Peixoto2020MergeSplit"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "peixoto2021"
+family = 3
+order = 3
+authors = "Peixoto"
+year = "2021"
+title = "Revealing Consensus and Dissensus between Network Partitions"
+url = "https://doi.org/10.1103/PhysRevX.11.021003"
+kind = "theory+method"
+root = "Sbm"
+paper = "Peixoto2021"
+repo = "lean4-sbm"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Generation of networks with given degrees and block structure
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "miller2011"
+family = 4
+order = 1
+authors = "Miller, Hagberg"
+year = "2011"
+title = "Efficient Generation of Networks with Given Expected Degrees"
+url = "https://doi.org/10.1007/978-3-642-21286-4_10"
+kind = "theory+algorithm"
+root = "Sbm"
+paper = "Miller2011"
+repo = "lean4-sbm"
+status = "todo"
+note = "In Algorithms and Models for the Web Graph, Lecture Notes in Computer Science (2011), pp. 115-126."
+
+[[paper]]
+id = "polaris"
+family = 4
+order = 2
+short = "Polaris"
+authors = "Preti, Riondato, Gionis, De Francisci Morales"
+year = "2025"
+title = "Polaris: Sampling from the Multigraph Configuration Model with Prescribed Color Assortativity"
+url = "https://doi.org/10.1145/3701551.3703560"
+kind = "theory+algorithm"
+root = "Sbm"
+paper = "Polaris"
+repo = "lean4-sbm"
+status = "todo"
+note = "In the Proceedings of the Eighteenth ACM International Conference on Web Search and Data Mining (WSDM '25), pp. 30-39; arXiv 2409.01363 (2024)."
+
+[[paper]]
+id = "almendra-hernandez2026"
+family = 4
+order = 3
+authors = "Almendra-Hernández, De Loera, Petrović"
+year = "2026"
+title = "Irreducible Markov chains on spaces of graphs with fixed degree-color sequences"
+url = "https://doi.org/10.2140/astat.2026.17.101"
+kind = "theory"
+root = "Sbm"
+paper = "AlmendraHernandez2026"
+repo = "lean4-sbm"
+status = "todo"
+note = "Algebraic Statistics 17 (2026), 101-123; arXiv 2402.09568 (2024)."
+
+# ---------------------------------------------------------------------------------------------
+# 5. Quality of fit of stochastic block models
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "vaca-ramirez2022"
+family = 5
+order = 1
+authors = "Vaca-Ramírez, Peixoto"
+year = "2022"
+title = "Systematic assessment of the quality of fit of the stochastic block model for empirical networks"
+url = "https://doi.org/10.1103/PhysRevE.105.054311"
+kind = "empirical"
+root = "Sbm"
+paper = "VacaRamirez2022"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "karwa2024"
+family = 5
+order = 2
+authors = "Karwa et al."
+year = "2024"
+title = "Monte Carlo goodness-of-fit tests for degree corrected and related stochastic blockmodels"
+url = "https://doi.org/10.1093/jrsssb/qkad084"
+kind = "theory+method"
+root = "Sbm"
+paper = "Karwa2024"
+repo = "lean4-sbm"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Connectivity of communities
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "cm"
+family = 6
+order = 1
+short = "CM"
+authors = "Park et al."
+year = "2024"
+title = "Well-connectedness and community detection"
+url = "https://doi.org/10.1371/journal.pcsy.0000009"
+kind = "method+empirical"
+root = "Sbm"
+paper = "Cm"
+repo = "lean4-sbm"
+status = "todo"
+note = "Defines the Connectivity Modifier (CM). Its conference version is Identifying Well-Connected Communities in Real-World and Synthetic Networks, Complex Networks & Their Applications XII (2024), pp. 3-14, doi 10.1007/978-3-031-53499-7_1; its preprint is arXiv 2303.02813."
+
+[[paper]]
+id = "cm-plus-plus"
+family = 6
+order = 2
+short = "CM++"
+authors = "Ramavarapu et al."
+year = "2024"
+title = "CM++ - A Meta-method for Well-Connected Community Detection"
+url = "https://doi.org/10.21105/joss.06073"
+kind = "method"
+root = "Sbm"
+paper = "CmPlusPlus"
+repo = "lean4-sbm"
+status = "todo"
+builds_on = ["cm"]
+
+[[paper]]
+id = "wcc"
+family = 6
+order = 3
+short = "WCC"
+authors = "Park et al."
+year = "2025"
+title = "Improved Community Detection Using Stochastic Block Models"
+url = "https://doi.org/10.1007/978-3-031-82435-7_9"
+kind = "method+empirical"
+root = "Sbm"
+paper = "Wcc"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
+note = "Defines the CC (Connected Components) and WCC (Well-Connected Clusters) treatments of the clusterings of graph-tool's stochastic block models. In Complex Networks & Their Applications XIII (2025), pp. 103-114; arXiv 2408.10464 (2024)."
+
+[[paper]]
+id = "reccs"
+family = 6
+order = 4
+short = "RECCS"
+authors = "Anne et al."
+year = "2025"
+title = "RECCS: Realistic Cluster Connectivity Simulator for Synthetic Network Generation"
+url = "https://doi.org/10.1142/S0219525925400041"
+kind = "method+empirical"
+root = "Sbm"
+paper = "Reccs"
+repo = "lean4-sbm"
+status = "todo"
+
+[[paper]]
+id = "ec-sbm"
+family = 6
+order = 5
+short = "EC-SBM"
+authors = "Vu-Le, Anne, Chacko, Warnow"
+year = "2025"
+title = "EC-SBM synthetic network generator"
+url = "https://doi.org/10.1007/s41109-025-00701-2"
+kind = "method+empirical"
+root = "Sbm"
+paper = "EcSbm"
+repo = "lean4-sbm"
+status = "todo"
+starred = true
