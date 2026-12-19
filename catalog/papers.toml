@@ -1,8 +1,11 @@
-# The papers of this hub, one [[paper]] per repository to be, grouped by family: the identifiability
-# of network models, the consistency of their estimators, detectability thresholds and minimax
-# rates. It has no families yet: the maintainer chooses them with its first papers.
+# The papers of this hub, one [[paper]] per repository to be, grouped by family: identifiability and
+# estimation, detectability and weak recovery, model comparison and statistical diagnostics,
+# information, description length and sampling, consistency as the number of blocks grows, the
+# number of communities, Bayesian consistency and posterior sampling, exact recovery and minimax
+# error, and hierarchical recovery.
 #
-# Each formalization records the exact citation of its paper in its Phase 0, and corrects the entry
+# The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
+# formalization records the exact citation of its paper in its Phase 0, and corrects the entry
 # here.
 #
 # Fields of a paper:
@@ -30,3 +33,468 @@
 #   covered_by  what is already formalized, and where
 #   note        anything else
 #   starred     true for a starred paper, on the shorter route through the field
+
+[[family]]
+id = 1
+title = "Identifiability and estimation"
+
+[[family]]
+id = 2
+title = "Detectability and weak recovery"
+
+[[family]]
+id = 3
+title = "Model comparison and statistical diagnostics"
+
+[[family]]
+id = 4
+title = "Information, description length and sampling"
+
+[[family]]
+id = 5
+title = "Consistency and growing numbers of blocks"
+
+[[family]]
+id = 6
+title = "Estimating the number of communities"
+
+[[family]]
+id = 7
+title = "Bayesian consistency and posterior sampling"
+
+[[family]]
+id = 8
+title = "Exact recovery and minimax error"
+
+[[family]]
+id = 9
+title = "Hierarchical community recovery"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Identifiability and estimation
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "allman2011"
+family = 1
+order = 1
+authors = "Allman, Matias, Rhodes"
+year = "2011"
+title = "Parameter identifiability in a class of random graph mixture models"
+url = "https://doi.org/10.1016/j.jspi.2010.11.022"
+kind = "theory"
+root = "Allman2011"
+status = "todo"
+
+[[paper]]
+id = "bickel2011"
+family = 1
+order = 2
+authors = "Bickel, Chen, Levina"
+year = "2011"
+title = "The method of moments and degree distributions for network models"
+url = "https://doi.org/10.1214/11-AOS904"
+kind = "theory"
+root = "Bickel2011"
+status = "todo"
+
+[[paper]]
+id = "gao2015"
+family = 1
+order = 3
+authors = "Gao, Lu, Zhou"
+year = "2015"
+title = "Rate-optimal graphon estimation"
+url = "https://doi.org/10.1214/15-AOS1354"
+kind = "theory"
+root = "Gao2015"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Detectability and weak recovery
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "massoulie2014"
+family = 2
+order = 1
+authors = "Massoulié"
+year = "2014"
+title = "Community detection thresholds and the weak Ramanujan property"
+url = "https://doi.org/10.1145/2591796.2591857"
+kind = "theory+algorithm"
+root = "Massoulie2014"
+status = "todo"
+note = "In the Proceedings of the 46th Annual ACM Symposium on Theory of Computing (STOC 2014), pp. 694-703."
+
+[[paper]]
+id = "mossel2015"
+family = 2
+order = 2
+authors = "Mossel, Neeman, Sly"
+year = "2015"
+title = "Reconstruction and estimation in the planted partition model"
+url = "https://doi.org/10.1007/s00440-014-0576-6"
+kind = "theory"
+root = "Mossel2015"
+status = "todo"
+
+[[paper]]
+id = "abbe2018"
+family = 2
+order = 3
+authors = "Abbe"
+year = "2018"
+title = "Community Detection and Stochastic Block Models: Recent Developments"
+url = "https://www.jmlr.org/papers/v18/16-480.html"
+kind = "survey"
+root = "Abbe2018"
+status = "todo"
+note = "Journal of Machine Learning Research 18 (2018), 1-86."
+
+[[paper]]
+id = "mossel2018"
+family = 2
+order = 4
+authors = "Mossel, Neeman, Sly"
+year = "2018"
+title = "A Proof of the Block Model Threshold Conjecture"
+url = "https://doi.org/10.1007/s00493-016-3238-8"
+kind = "theory+algorithm"
+root = "Mossel2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Model comparison and statistical diagnostics
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "clauset2009"
+family = 3
+order = 1
+authors = "Clauset, Shalizi, Newman"
+year = "2009"
+title = "Power-Law Distributions in Empirical Data"
+url = "https://doi.org/10.1137/070710111"
+kind = "theory+method"
+root = "Clauset2009"
+status = "todo"
+
+[[paper]]
+id = "yan2014"
+family = 3
+order = 2
+authors = "Yan et al."
+year = "2014"
+title = "Model selection for degree-corrected block models"
+url = "https://doi.org/10.1088/1742-5468/2014/05/P05007"
+kind = "theory+method"
+root = "Yan2014"
+status = "todo"
+
+[[paper]]
+id = "valles-catala2018"
+family = 3
+order = 3
+authors = "Vallès-Català, Peixoto, Sales-Pardo, Guimerà"
+year = "2018"
+title = "Consistencies and inconsistencies between model selection and link prediction in networks"
+url = "https://doi.org/10.1103/PhysRevE.97.062316"
+kind = "empirical"
+root = "VallesCatala2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 4. Information, description length and sampling
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "shannon1948"
+family = 4
+order = 1
+authors = "Shannon"
+year = "1948"
+title = "A mathematical theory of communication"
+url = "https://doi.org/10.1002/j.1538-7305.1948.tb00917.x"
+kind = "theory"
+root = "Shannon1948"
+status = "todo"
+
+[[paper]]
+id = "hastings1970"
+family = 4
+order = 2
+authors = "Hastings"
+year = "1970"
+title = "Monte Carlo sampling methods using Markov chains and their applications"
+url = "https://doi.org/10.1093/biomet/57.1.97"
+kind = "theory+method"
+root = "Hastings1970"
+status = "todo"
+
+[[paper]]
+id = "rissanen1978"
+family = 4
+order = 3
+authors = "Rissanen"
+year = "1978"
+title = "Modeling by shortest data description"
+url = "https://doi.org/10.1016/0005-1098(78)90005-5"
+kind = "theory+method"
+root = "Rissanen1978"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Consistency and growing numbers of blocks
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "bickel2009"
+family = 5
+order = 1
+authors = "Bickel, Chen"
+year = "2009"
+title = "A nonparametric view of network models and Newman–Girvan and other modularities"
+url = "https://doi.org/10.1073/pnas.0907096106"
+kind = "theory"
+root = "Bickel2009"
+status = "todo"
+
+[[paper]]
+id = "choi2012"
+family = 5
+order = 2
+authors = "Choi, Wolfe, Airoldi"
+year = "2012"
+title = "Stochastic blockmodels with a growing number of classes"
+url = "https://doi.org/10.1093/biomet/asr053"
+kind = "theory"
+root = "Choi2012"
+status = "todo"
+
+[[paper]]
+id = "zhao2012"
+family = 5
+order = 3
+authors = "Zhao, Levina, Zhu"
+year = "2012"
+title = "Consistency of community detection in networks under degree-corrected stochastic block models"
+url = "https://doi.org/10.1214/12-AOS1036"
+kind = "theory"
+root = "Zhao2012"
+status = "todo"
+note = "Its arXiv version, 1110.3854 (revised 2015), is the published paper with corrections."
+
+[[paper]]
+id = "rohe2014"
+family = 5
+order = 4
+authors = "Rohe, Qin, Fan"
+year = "2014"
+title = "The Highest Dimensional Stochastic Blockmodel with a Regularized Estimator"
+url = "https://doi.org/10.5705/ss.2013.066"
+kind = "theory+method"
+root = "Rohe2014"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 6. Estimating the number of communities
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "wang2017"
+family = 6
+order = 1
+authors = "Wang, Bickel"
+year = "2017"
+title = "Likelihood-based model selection for stochastic block models"
+url = "https://doi.org/10.1214/16-AOS1457"
+kind = "theory+method"
+root = "Wang2017"
+status = "todo"
+
+[[paper]]
+id = "hu2020"
+family = 6
+order = 2
+authors = "Hu, Qin, Yan, Zhao"
+year = "2020"
+title = "Corrected Bayesian Information Criterion for Stochastic Block Models"
+url = "https://doi.org/10.1080/01621459.2019.1637744"
+kind = "theory+method"
+root = "Hu2020"
+status = "todo"
+
+[[paper]]
+id = "ma2021"
+family = 6
+order = 3
+authors = "Ma, Su, Zhang"
+year = "2021"
+title = "Determining the Number of Communities in Degree-corrected Stochastic Block Models"
+url = "https://www.jmlr.org/papers/v22/20-037.html"
+kind = "theory+method"
+root = "Ma2021"
+status = "todo"
+note = "Journal of Machine Learning Research 22 (2021), 1-63."
+
+[[paper]]
+id = "norros2022"
+family = 6
+order = 4
+authors = "Norros, Reittu, Bazsó"
+year = "2022"
+title = "On model selection for dense stochastic block models"
+url = "https://doi.org/10.1017/apr.2021.29"
+kind = "theory"
+root = "Norros2022"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 7. Bayesian consistency and posterior sampling
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "van-der-pas2018"
+family = 7
+order = 1
+authors = "van der Pas, van der Vaart"
+year = "2018"
+title = "Bayesian community detection"
+url = "https://doi.org/10.1214/17-BA1078"
+kind = "theory"
+root = "VanDerPas2018"
+status = "todo"
+
+[[paper]]
+id = "geng2019"
+family = 7
+order = 2
+authors = "Geng, Bhattacharya, Pati"
+year = "2019"
+title = "Probabilistic Community Detection With Unknown Number of Communities"
+url = "https://doi.org/10.1080/01621459.2018.1458618"
+kind = "theory+method"
+root = "Geng2019"
+status = "todo"
+
+[[paper]]
+id = "jiang2021"
+family = 7
+order = 3
+authors = "Jiang, Tokdar"
+year = "2021"
+title = "Consistent Bayesian Community Detection"
+url = "https://arxiv.org/abs/2101.06531"
+kind = "theory"
+root = "Jiang2021"
+status = "todo"
+note = "A preprint, on arXiv only (2101.06531)."
+
+[[paper]]
+id = "zhuo2021"
+family = 7
+order = 4
+authors = "Zhuo, Gao"
+year = "2021"
+title = "Mixing Time of Metropolis-Hastings for Bayesian Community Detection"
+url = "https://www.jmlr.org/papers/v22/18-770.html"
+kind = "theory"
+root = "Zhuo2021"
+status = "todo"
+note = "Journal of Machine Learning Research 22 (2021), 1-89."
+
+# ---------------------------------------------------------------------------------------------
+# 8. Exact recovery and minimax error
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "abbe2015"
+family = 8
+order = 1
+authors = "Abbe, Sandon"
+year = "2015"
+title = "Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery"
+url = "https://doi.org/10.1109/FOCS.2015.47"
+kind = "theory+algorithm"
+root = "Abbe2015"
+status = "todo"
+note = "In the 2015 IEEE 56th Annual Symposium on Foundations of Computer Science (FOCS 2015), pp. 670-688."
+
+[[paper]]
+id = "abbe2016"
+family = 8
+order = 2
+authors = "Abbe, Bandeira, Hall"
+year = "2016"
+title = "Exact Recovery in the Stochastic Block Model"
+url = "https://doi.org/10.1109/TIT.2015.2490670"
+kind = "theory+algorithm"
+root = "Abbe2016"
+status = "todo"
+
+[[paper]]
+id = "zhang2016"
+family = 8
+order = 3
+authors = "Zhang, Zhou"
+year = "2016"
+title = "Minimax Rates of Community Detection in Stochastic Block Models"
+url = "https://doi.org/10.1214/15-AOS1428"
+kind = "theory"
+root = "Zhang2016"
+status = "todo"
+
+[[paper]]
+id = "gao2017"
+family = 8
+order = 4
+authors = "Gao, Ma, Zhang, Zhou"
+year = "2017"
+title = "Achieving Optimal Misclassification Proportion in Stochastic Block Models"
+url = "https://www.jmlr.org/papers/v18/16-245.html"
+kind = "theory+algorithm"
+root = "Gao2017"
+status = "todo"
+note = "Journal of Machine Learning Research 18 (2017), 1-45."
+
+[[paper]]
+id = "gao2018"
+family = 8
+order = 5
+authors = "Gao, Ma, Zhang, Zhou"
+year = "2018"
+title = "Community Detection in Degree-Corrected Block Models"
+url = "https://doi.org/10.1214/17-AOS1615"
+kind = "theory+algorithm"
+root = "Gao2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 9. Hierarchical community recovery
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "lei2020"
+family = 9
+order = 1
+authors = "Lei, Li, Lou"
+year = "2020"
+title = "Consistency of Spectral Clustering on Hierarchical Stochastic Block Models"
+url = "https://arxiv.org/abs/2004.14531"
+kind = "theory"
+root = "Lei2020"
+status = "todo"
+note = "A preprint, on arXiv only (2004.14531)."
+
+[[paper]]
+id = "dreveton2026"
+family = 9
+order = 2
+authors = "Dreveton, Kuroda, Grossglauser, Thiran"
+year = "2026"
+title = "When Does Bottom-Up Beat Top-Down in Hierarchical Community Detection?"
+url = "https://doi.org/10.1080/01621459.2025.2569711"
+kind = "theory+algorithm"
+root = "Dreveton2026"
+status = "todo"
