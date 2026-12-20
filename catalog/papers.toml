@@ -258,7 +258,10 @@ title = "Monte Carlo sampling methods using Markov chains and their applications
 url = "https://doi.org/10.1093/biomet/57.1.97"
 kind = "theory+method"
 root = "Hastings1970"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-zhang2020", what = "the Metropolis–Hastings chain on a finite state space: detailed balance, stationarity, and convergence for an irreducible aperiodic proposal that proposes the reverse of each move (External.Hastings1970)" },
+]
 
 [[paper]]
 id = "rissanen1978"

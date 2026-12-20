@@ -27,13 +27,13 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [1. Identifiability and estimation](#1-identifiability-and-estimation) | 4 | 0 | 0 | 0 | 4 |
 | [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 5 | 0 | 0 | 0 | 5 |
 | [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 3 | 0 | 0 | 0 | 3 |
-| [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 3 | 0 | 1 | 0 | 2 |
+| [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 3 | 0 | 1 | 1 | 1 |
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 1 | 3 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 4 | 0 | 0 | 0 | 4 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
 | [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 1 | 0 | 9 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **39** | **0** | **2** | **1** | **36** |
+| **All** | **39** | **0** | **2** | **2** | **35** |
 
 <!-- END catalog:summary -->
 
@@ -74,7 +74,7 @@ The starred papers (★) are a shorter route through the field.
 ### 4. Information, description length and sampling
 
 - [ ] Shannon (1948), [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x), in progress
-- [ ] Hastings (1970), [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97)
+- [ ] Hastings (1970), [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97), partly covered by lean4-zhang2020
 - [ ] ★ Rissanen (1978), [Modeling by shortest data description](https://doi.org/10.1016/0005-1098(78)90005-5)
 
 ### 5. Consistency and growing numbers of blocks
