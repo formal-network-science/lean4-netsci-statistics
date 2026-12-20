@@ -461,7 +461,7 @@ title = "Exact Recovery in the Stochastic Block Model"
 url = "https://doi.org/10.1109/TIT.2015.2490670"
 kind = "theory+algorithm"
 root = "Abbe2016"
-status = "todo"
+status = "in-progress"
 starred = true
 
 [[paper]]

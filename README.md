@@ -31,9 +31,9 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 0 | 4 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 4 | 0 | 0 | 0 | 4 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 0 | 0 | 10 |
+| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 1 | 0 | 9 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **39** | **0** | **1** | **0** | **38** |
+| **All** | **39** | **0** | **2** | **0** | **37** |
 
 <!-- END catalog:summary -->
 
@@ -101,7 +101,7 @@ The starred papers (★) are a shorter route through the field.
 ### 8. Exact recovery and minimax error
 
 - [ ] Abbe, Sandon (2015), [Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery](https://doi.org/10.1109/FOCS.2015.47)
-- [ ] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670)
+- [ ] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670), in progress
 - [ ] ★ Zhang, Zhou (2016), [Minimax Rates of Community Detection in Stochastic Block Models](https://doi.org/10.1214/15-AOS1428)
 - [ ] Hajek, Wu, Xu (2016), [Achieving Exact Cluster Recovery Threshold via Semidefinite Programming](https://doi.org/10.1109/TIT.2016.2546280)
 - [ ] Mossel, Neeman, Sly (2016), [Consistency thresholds for the planted bisection model](https://doi.org/10.1214/16-EJP4185)
