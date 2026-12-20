@@ -28,12 +28,12 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 5 | 0 | 0 | 0 | 5 |
 | [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 3 | 0 | 0 | 0 | 3 |
 | [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 3 | 0 | 1 | 0 | 2 |
-| [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 0 | 4 |
+| [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 1 | 3 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 4 | 0 | 0 | 0 | 4 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
 | [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 1 | 0 | 9 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **39** | **0** | **2** | **0** | **37** |
+| **All** | **39** | **0** | **2** | **1** | **36** |
 
 <!-- END catalog:summary -->
 
@@ -79,7 +79,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 5. Consistency and growing numbers of blocks
 
-- [ ] ★ Bickel, Chen (2009), [A nonparametric view of network models and Newman–Girvan and other modularities](https://doi.org/10.1073/pnas.0907096106)
+- [ ] ★ Bickel, Chen (2009), [A nonparametric view of network models and Newman–Girvan and other modularities](https://doi.org/10.1073/pnas.0907096106), partly covered by lean4-peixoto2012
 - [ ] Choi, Wolfe, Airoldi (2012), [Stochastic blockmodels with a growing number of classes](https://doi.org/10.1093/biomet/asr053)
 - [ ] Zhao, Levina, Zhu (2012), [Consistency of community detection in networks under degree-corrected stochastic block models](https://doi.org/10.1214/12-AOS1036)
 - [ ] Rohe, Qin, Fan (2014), [The Highest Dimensional Stochastic Blockmodel with a Regularized Estimator](https://doi.org/10.5705/ss.2013.066)

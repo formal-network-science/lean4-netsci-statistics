@@ -287,8 +287,11 @@ title = "A nonparametric view of network models and Newman–Girvan and other mo
 url = "https://doi.org/10.1073/pnas.0907096106"
 kind = "theory"
 root = "Bickel2009"
-status = "todo"
+status = "partial"
 starred = true
+covered_by = [
+  { repo = "lean4-peixoto2012", what = "the likelihood modularity, the maximum of the Bernoulli blockmodel's log-likelihood (External.BickelChen2009.profile)" },
+]
 
 [[paper]]
 id = "choi2012"
