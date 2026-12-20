@@ -126,6 +126,7 @@ kind = "theory+algorithm"
 root = "Massoulie2014"
 status = "todo"
 note = "In the Proceedings of the 46th Annual ACM Symposium on Theory of Computing (STOC 2014), pp. 694-703."
+starred = true
 
 [[paper]]
 id = "mossel2015"
@@ -151,6 +152,7 @@ kind = "survey"
 root = "Abbe2018"
 status = "todo"
 note = "Journal of Machine Learning Research 18 (2018), 1-86."
+starred = true
 
 [[paper]]
 id = "mossel2018"
@@ -163,6 +165,7 @@ url = "https://doi.org/10.1007/s00493-016-3238-8"
 kind = "theory+algorithm"
 root = "Mossel2018"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 3. Model comparison and statistical diagnostics
@@ -244,6 +247,7 @@ url = "https://doi.org/10.1016/0005-1098(78)90005-5"
 kind = "theory+method"
 root = "Rissanen1978"
 status = "todo"
+starred = true
 
 # ---------------------------------------------------------------------------------------------
 # 5. Consistency and growing numbers of blocks
@@ -260,6 +264,7 @@ url = "https://doi.org/10.1073/pnas.0907096106"
 kind = "theory"
 root = "Bickel2009"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "choi2012"
@@ -433,6 +438,7 @@ url = "https://doi.org/10.1109/TIT.2015.2490670"
 kind = "theory+algorithm"
 root = "Abbe2016"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "zhang2016"
@@ -445,6 +451,7 @@ url = "https://doi.org/10.1214/15-AOS1428"
 kind = "theory"
 root = "Zhang2016"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "gao2017"
