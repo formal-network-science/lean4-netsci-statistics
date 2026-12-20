@@ -115,6 +115,18 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
+id = "abbe2023"
+family = 1
+order = 4
+authors = "Abbe, Li, Sly"
+year = "2023"
+title = "Learning sparse graphons and the generalized Kesten–Stigum threshold"
+url = "https://doi.org/10.1214/23-AOS2262"
+kind = "theory+algorithm"
+root = "Abbe2023"
+status = "todo"
+
+[[paper]]
 id = "massoulie2014"
 family = 2
 order = 1
@@ -141,7 +153,7 @@ root = "Mossel2015"
 status = "todo"
 
 [[paper]]
-id = "abbe2018"
+id = "abbe2018-survey"
 family = 2
 order = 3
 authors = "Abbe"
@@ -149,7 +161,7 @@ year = "2018"
 title = "Community Detection and Stochastic Block Models: Recent Developments"
 url = "https://www.jmlr.org/papers/v18/16-480.html"
 kind = "survey"
-root = "Abbe2018"
+root = "Abbe2018Survey"
 status = "todo"
 note = "Journal of Machine Learning Research 18 (2018), 1-86."
 starred = true
@@ -170,6 +182,18 @@ starred = true
 # ---------------------------------------------------------------------------------------------
 # 3. Model comparison and statistical diagnostics
 # ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "abbe2018-achievability"
+family = 2
+order = 5
+authors = "Abbe, Sandon"
+year = "2018"
+title = "Proof of the Achievability Conjectures for the General Stochastic Block Model"
+url = "https://doi.org/10.1002/cpa.21719"
+kind = "theory+algorithm"
+root = "Abbe2018Achievability"
+status = "todo"
 
 [[paper]]
 id = "clauset2009"
@@ -454,9 +478,33 @@ status = "todo"
 starred = true
 
 [[paper]]
-id = "gao2017"
+id = "hajek2016"
 family = 8
 order = 4
+authors = "Hajek, Wu, Xu"
+year = "2016"
+title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming"
+url = "https://doi.org/10.1109/TIT.2016.2546280"
+kind = "theory+algorithm"
+root = "Hajek2016"
+status = "todo"
+
+[[paper]]
+id = "mossel2016"
+family = 8
+order = 5
+authors = "Mossel, Neeman, Sly"
+year = "2016"
+title = "Consistency thresholds for the planted bisection model"
+url = "https://doi.org/10.1214/16-EJP4185"
+kind = "theory+algorithm"
+root = "Mossel2016"
+status = "todo"
+
+[[paper]]
+id = "gao2017"
+family = 8
+order = 6
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2017"
 title = "Achieving Optimal Misclassification Proportion in Stochastic Block Models"
@@ -469,7 +517,7 @@ note = "Journal of Machine Learning Research 18 (2017), 1-45."
 [[paper]]
 id = "gao2018"
 family = 8
-order = 5
+order = 7
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2018"
 title = "Community Detection in Degree-Corrected Block Models"
@@ -481,6 +529,42 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 # 9. Hierarchical community recovery
 # ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "bandeira2018"
+family = 8
+order = 8
+authors = "Bandeira"
+year = "2018"
+title = "Random Laplacian Matrices and Convex Relaxations"
+url = "https://doi.org/10.1007/s10208-016-9341-9"
+kind = "theory+algorithm"
+root = "Bandeira2018"
+status = "todo"
+
+[[paper]]
+id = "abbe2020"
+family = 8
+order = 9
+authors = "Abbe, Fan, Wang, Zhong"
+year = "2020"
+title = "Entrywise eigenvector analysis of random matrices with low expected rank"
+url = "https://doi.org/10.1214/19-AOS1854"
+kind = "theory+algorithm"
+root = "Abbe2020"
+status = "todo"
+
+[[paper]]
+id = "abbe2022"
+family = 8
+order = 10
+authors = "Abbe, Fan, Wang"
+year = "2022"
+title = "An ℓp theory of PCA and spectral clustering"
+url = "https://doi.org/10.1214/22-AOS2196"
+kind = "theory+algorithm"
+root = "Abbe2022"
+status = "todo"
 
 [[paper]]
 id = "lei2020"

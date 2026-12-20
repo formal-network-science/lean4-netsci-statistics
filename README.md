@@ -24,16 +24,16 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Identifiability and estimation](#1-identifiability-and-estimation) | 3 | 0 | 0 | 0 | 3 |
-| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 4 | 0 | 0 | 0 | 4 |
+| [1. Identifiability and estimation](#1-identifiability-and-estimation) | 4 | 0 | 0 | 0 | 4 |
+| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 5 | 0 | 0 | 0 | 5 |
 | [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 3 | 0 | 0 | 0 | 3 |
 | [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 3 | 0 | 0 | 0 | 3 |
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 0 | 4 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 4 | 0 | 0 | 0 | 4 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 5 | 0 | 0 | 0 | 5 |
+| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 0 | 0 | 10 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **32** | **0** | **0** | **0** | **32** |
+| **All** | **39** | **0** | **0** | **0** | **39** |
 
 <!-- END catalog:summary -->
 
@@ -55,6 +55,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Allman, Matias, Rhodes (2011), [Parameter identifiability in a class of random graph mixture models](https://doi.org/10.1016/j.jspi.2010.11.022)
 - [ ] Bickel, Chen, Levina (2011), [The method of moments and degree distributions for network models](https://doi.org/10.1214/11-AOS904)
 - [ ] Gao, Lu, Zhou (2015), [Rate-optimal graphon estimation](https://doi.org/10.1214/15-AOS1354)
+- [ ] Abbe, Li, Sly (2023), [Learning sparse graphons and the generalized Kesten–Stigum threshold](https://doi.org/10.1214/23-AOS2262)
 
 ### 2. Detectability and weak recovery
 
@@ -62,6 +63,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Mossel, Neeman, Sly (2015), [Reconstruction and estimation in the planted partition model](https://doi.org/10.1007/s00440-014-0576-6)
 - [ ] ★ Abbe (2018), [Community Detection and Stochastic Block Models: Recent Developments](https://www.jmlr.org/papers/v18/16-480.html)
 - [ ] ★ Mossel, Neeman, Sly (2018), [A Proof of the Block Model Threshold Conjecture](https://doi.org/10.1007/s00493-016-3238-8)
+- [ ] Abbe, Sandon (2018), [Proof of the Achievability Conjectures for the General Stochastic Block Model](https://doi.org/10.1002/cpa.21719)
 
 ### 3. Model comparison and statistical diagnostics
 
@@ -101,8 +103,13 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Abbe, Sandon (2015), [Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery](https://doi.org/10.1109/FOCS.2015.47)
 - [ ] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670)
 - [ ] ★ Zhang, Zhou (2016), [Minimax Rates of Community Detection in Stochastic Block Models](https://doi.org/10.1214/15-AOS1428)
+- [ ] Hajek, Wu, Xu (2016), [Achieving Exact Cluster Recovery Threshold via Semidefinite Programming](https://doi.org/10.1109/TIT.2016.2546280)
+- [ ] Mossel, Neeman, Sly (2016), [Consistency thresholds for the planted bisection model](https://doi.org/10.1214/16-EJP4185)
 - [ ] Gao, Ma, Zhang, Zhou (2017), [Achieving Optimal Misclassification Proportion in Stochastic Block Models](https://www.jmlr.org/papers/v18/16-245.html)
 - [ ] Gao, Ma, Zhang, Zhou (2018), [Community Detection in Degree-Corrected Block Models](https://doi.org/10.1214/17-AOS1615)
+- [ ] Bandeira (2018), [Random Laplacian Matrices and Convex Relaxations](https://doi.org/10.1007/s10208-016-9341-9)
+- [ ] Abbe, Fan, Wang, Zhong (2020), [Entrywise eigenvector analysis of random matrices with low expected rank](https://doi.org/10.1214/19-AOS1854)
+- [ ] Abbe, Fan, Wang (2022), [An ℓp theory of PCA and spectral clustering](https://doi.org/10.1214/22-AOS2196)
 
 ### 9. Hierarchical community recovery
 
