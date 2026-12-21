@@ -467,7 +467,9 @@ title = "Exact Recovery in the Stochastic Block Model"
 url = "https://doi.org/10.1109/TIT.2015.2490670"
 kind = "theory+algorithm"
 root = "Abbe2016"
-status = "in-progress"
+status = "formalized"
+commit = "a6f25d57bd668c6196f815d2582f2d920590612f"
+builds_on = ["erdos1960", "massoulie2014"]
 starred = true
 
 [[paper]]
@@ -493,7 +495,10 @@ title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming
 url = "https://doi.org/10.1109/TIT.2016.2546280"
 kind = "theory+algorithm"
 root = "Hajek2016"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-abbe2016", what = "the dual certificate for two equal communities, for all (α + β)/2 - √(αβ) > 1, for the penalized form of the semidefinite program (Abbe2016.sharp_certificate, Abbe2016.sdpEstimator_recovery_of_threshold)" },
+]
 
 [[paper]]
 id = "mossel2016"
@@ -505,7 +510,10 @@ title = "Consistency thresholds for the planted bisection model"
 url = "https://doi.org/10.1214/16-EJP4185"
 kind = "theory+algorithm"
 root = "Mossel2016"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-abbe2016", what = "for edge probabilities α log n / n and β log n / n with α and β constant: exact recovery by maximum likelihood above the threshold and, for β > 0, at it, and its failure below (Abbe2016.theorem1, Abbe2016.theorem2, Abbe2016.thr_recovery)" },
+]
 
 [[paper]]
 id = "gao2017"
@@ -546,7 +554,10 @@ title = "Random Laplacian Matrices and Convex Relaxations"
 url = "https://doi.org/10.1007/s10208-016-9341-9"
 kind = "theory+algorithm"
 root = "Bandeira2018"
-status = "todo"
+status = "partial"
+covered_by = [
+  { repo = "lean4-abbe2016", what = "exact recovery of two equal communities by the semidefinite program down to the threshold, by the argument of hajek2016 (Abbe2016.sdpEstimator_recovery_of_threshold)" },
+]
 
 [[paper]]
 id = "abbe2020"

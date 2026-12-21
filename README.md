@@ -31,9 +31,9 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 4 | 0 | 0 | 1 | 3 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 4 | 0 | 0 | 0 | 4 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 0 | 1 | 0 | 9 |
+| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 10 | 1 | 0 | 3 | 6 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 2 | 0 | 0 | 0 | 2 |
-| **All** | **39** | **0** | **2** | **2** | **35** |
+| **All** | **39** | **1** | **1** | **5** | **32** |
 
 <!-- END catalog:summary -->
 
@@ -101,13 +101,13 @@ The starred papers (★) are a shorter route through the field.
 ### 8. Exact recovery and minimax error
 
 - [ ] Abbe, Sandon (2015), [Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery](https://doi.org/10.1109/FOCS.2015.47)
-- [ ] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670), in progress
+- [x] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670): [lean4-abbe2016](https://github.com/formal-network-science/lean4-abbe2016)
 - [ ] ★ Zhang, Zhou (2016), [Minimax Rates of Community Detection in Stochastic Block Models](https://doi.org/10.1214/15-AOS1428)
-- [ ] Hajek, Wu, Xu (2016), [Achieving Exact Cluster Recovery Threshold via Semidefinite Programming](https://doi.org/10.1109/TIT.2016.2546280)
-- [ ] Mossel, Neeman, Sly (2016), [Consistency thresholds for the planted bisection model](https://doi.org/10.1214/16-EJP4185)
+- [ ] Hajek, Wu, Xu (2016), [Achieving Exact Cluster Recovery Threshold via Semidefinite Programming](https://doi.org/10.1109/TIT.2016.2546280), partly covered by lean4-abbe2016
+- [ ] Mossel, Neeman, Sly (2016), [Consistency thresholds for the planted bisection model](https://doi.org/10.1214/16-EJP4185), partly covered by lean4-abbe2016
 - [ ] Gao, Ma, Zhang, Zhou (2017), [Achieving Optimal Misclassification Proportion in Stochastic Block Models](https://www.jmlr.org/papers/v18/16-245.html)
 - [ ] Gao, Ma, Zhang, Zhou (2018), [Community Detection in Degree-Corrected Block Models](https://doi.org/10.1214/17-AOS1615)
-- [ ] Bandeira (2018), [Random Laplacian Matrices and Convex Relaxations](https://doi.org/10.1007/s10208-016-9341-9)
+- [ ] Bandeira (2018), [Random Laplacian Matrices and Convex Relaxations](https://doi.org/10.1007/s10208-016-9341-9), partly covered by lean4-abbe2016
 - [ ] Abbe, Fan, Wang, Zhong (2020), [Entrywise eigenvector analysis of random matrices with low expected rank](https://doi.org/10.1214/19-AOS1854)
 - [ ] Abbe, Fan, Wang (2022), [An ℓp theory of PCA and spectral clustering](https://doi.org/10.1214/22-AOS2196)
 
