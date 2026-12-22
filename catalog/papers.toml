@@ -654,8 +654,11 @@ title = "Modeling by shortest data description"
 url = "https://doi.org/10.1016/0005-1098(78)90005-5"
 kind = "theory+method"
 root = "Rissanen1978"
-status = "todo"
+status = "formalized"
+repo = "vltanh/lean4-rissanen1978"
+commit = "1b00f72ad8272af9be03b73611a27073f50d3882"
 starred = true
+note = "Automatica 14 (1978), no. 5, pp. 465-471. The paper is about modeling in general, so its formalization is outside the collection, on the package lean4-information-theory. It proves the claims that have a precise statement, those that are false as printed in corrected form."
 
 # ---------------------------------------------------------------------------------------------
 # 5. Consistency and growing numbers of blocks
