@@ -28,14 +28,14 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [1. Identifiability and estimation](#1-identifiability-and-estimation) | 11 | 0 | 0 | 0 | 11 |
 | [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 23 | 0 | 0 | 0 | 23 |
 | [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 7 | 0 | 0 | 0 | 7 |
-| [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 4 | 3 | 0 | 0 | 1 |
+| [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 4 | 4 | 0 | 0 | 0 |
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 20 | 0 | 0 | 1 | 19 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 10 | 0 | 0 | 0 | 10 |
 | [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
 | [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 24 | 1 | 0 | 3 | 20 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 6 | 0 | 0 | 0 | 6 |
 | [10. Exponential random graphs and latent spaces](#10-exponential-random-graphs-and-latent-spaces) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **117** | **4** | **0** | **4** | **109** |
+| **All** | **117** | **5** | **0** | **4** | **108** |
 
 <!-- END catalog:summary -->
 
@@ -105,7 +105,7 @@ The starred papers (★) are a shorter route through the field.
 ### 4. Information, description length and sampling
 
 - [x] ★ Shannon (1948), [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x): [vltanh/lean4-shannon1948](https://github.com/vltanh/lean4-shannon1948) (outside the collection)
-- [ ] Metropolis, Rosenbluth, Rosenbluth, Teller, Teller (1953), [Equation of State Calculations by Fast Computing Machines](https://doi.org/10.1063/1.1699114)
+- [x] Metropolis, Rosenbluth, Rosenbluth, Teller, Teller (1953), [Equation of State Calculations by Fast Computing Machines](https://doi.org/10.1063/1.1699114): [vltanh/lean4-metropolis1953](https://github.com/vltanh/lean4-metropolis1953) (outside the collection)
 - [x] ★ Hastings (1970), [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97): [vltanh/lean4-hastings1970](https://github.com/vltanh/lean4-hastings1970) (outside the collection)
 - [x] ★ Rissanen (1978), [Modeling by shortest data description](https://doi.org/10.1016/0005-1098(78)90005-5): [vltanh/lean4-rissanen1978](https://github.com/vltanh/lean4-rissanen1978) (outside the collection)
 
