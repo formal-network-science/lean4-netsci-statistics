@@ -468,7 +468,7 @@ url = "https://doi.org/10.1109/TIT.2015.2490670"
 kind = "theory+algorithm"
 root = "Abbe2016"
 status = "formalized"
-commit = "2e6871b8d603f1523064ace559f469ff913e15fb"
+commit = "a3b92c623cb5121bf20d6b0678e62b4a1815dfc2"
 builds_on = ["erdos1960", "massoulie2014"]
 starred = true
 
