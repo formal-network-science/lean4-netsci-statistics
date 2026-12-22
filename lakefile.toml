@@ -13,7 +13,7 @@ maxSynthPendingDepth = 3
 [[require]]
 name = "NetworkScience"
 git = "https://github.com/formal-network-science/lean4-netsci"
-rev = "f30a273e667a811c7f18eae034a322fc6eee9eca"
+rev = "ac8322235ac11cc6cc045a5c32536273ccbc33b8"
 
 [[require]]
 name = "mathlib"
