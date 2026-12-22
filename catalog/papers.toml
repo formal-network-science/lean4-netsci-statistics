@@ -1,8 +1,8 @@
 # The papers of this hub, one [[paper]] per repository to be, grouped by family: identifiability and
 # estimation, detectability and weak recovery, model comparison and statistical diagnostics,
-# information, description length and sampling, consistency as the number of blocks grows, the
-# number of communities, Bayesian consistency and posterior sampling, exact recovery and minimax
-# error, hierarchical recovery, and exponential random graphs and latent spaces.
+# consistency as the number of blocks grows, the number of communities, Bayesian consistency and
+# posterior sampling, exact recovery and minimax error, hierarchical recovery, and exponential
+# random graphs and latent spaces.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -24,8 +24,8 @@
 #   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
 #   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
 #               "in-progress" (its repository exists), or "formalized"
-#   repo        only when the repository is not named lean4-<id>; one outside the collection is
-#               named with its owner, "<owner>/<name>" (CONVENTIONS, Section 2)
+#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
+#               share a repository (CONVENTIONS, Section 3)
 #   commit      for a formalized paper: the commit that other repositories require
 #   uses        other hubs whose library its formalization requires, besides this one
 #   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known
@@ -48,30 +48,26 @@ title = "Model comparison and statistical diagnostics"
 
 [[family]]
 id = 4
-title = "Information, description length and sampling"
-
-[[family]]
-id = 5
 title = "Consistency and growing numbers of blocks"
 
 [[family]]
-id = 6
+id = 5
 title = "Estimating the number of communities"
 
 [[family]]
-id = 7
+id = 6
 title = "Bayesian consistency and posterior sampling"
 
 [[family]]
-id = 8
+id = 7
 title = "Exact recovery and minimax error"
 
 [[family]]
-id = 9
+id = 8
 title = "Hierarchical community recovery"
 
 [[family]]
-id = 10
+id = 9
 title = "Exponential random graphs and latent spaces"
 
 # ---------------------------------------------------------------------------------------------
@@ -258,9 +254,21 @@ root = "Reichardt2008"
 status = "todo"
 
 [[paper]]
-id = "sly2011"
+id = "coja-oghlan2010"
 family = 2
 order = 4
+authors = "Coja-Oghlan"
+year = "2010"
+title = "Graph Partitioning via Adaptive Spectral Techniques"
+url = "https://doi.org/10.1017/S0963548309990514"
+kind = "theory+algorithm"
+root = "CojaOghlan2010"
+status = "todo"
+
+[[paper]]
+id = "sly2011"
+family = 2
+order = 5
 authors = "Sly"
 year = "2011"
 title = "Reconstruction for the Potts model"
@@ -272,7 +280,7 @@ status = "todo"
 [[paper]]
 id = "nadakuditi2012"
 family = 2
-order = 5
+order = 6
 authors = "Nadakuditi, Newman"
 year = "2012"
 title = "Graph Spectra and the Detectability of Community Structure in Networks"
@@ -284,7 +292,7 @@ status = "todo"
 [[paper]]
 id = "massoulie2014"
 family = 2
-order = 6
+order = 7
 authors = "Massoulié"
 year = "2014"
 title = "Community detection thresholds and the weak Ramanujan property"
@@ -298,7 +306,7 @@ starred = true
 [[paper]]
 id = "arias-castro2014"
 family = 2
-order = 7
+order = 8
 authors = "Arias-Castro, Verzelen"
 year = "2014"
 title = "Community detection in dense random networks"
@@ -310,7 +318,7 @@ status = "todo"
 [[paper]]
 id = "mossel2015"
 family = 2
-order = 8
+order = 9
 authors = "Mossel, Neeman, Sly"
 year = "2015"
 title = "Reconstruction and estimation in the planted partition model"
@@ -323,7 +331,7 @@ starred = true
 [[paper]]
 id = "chin2015"
 family = 2
-order = 9
+order = 10
 authors = "Chin, Rao, Vu"
 year = "2015"
 title = "Stochastic Block Model and Community Detection in Sparse Graphs: A spectral algorithm with optimal rate of recovery"
@@ -336,7 +344,7 @@ note = "In the 28th Conference on Learning Theory (COLT 2015), PMLR 40, pp. 391-
 [[paper]]
 id = "banks2016"
 family = 2
-order = 10
+order = 11
 authors = "Banks, Moore, Neeman, Netrapalli"
 year = "2016"
 title = "Information-theoretic thresholds for community detection in sparse networks"
@@ -349,7 +357,7 @@ note = "In the 29th Conference on Learning Theory (COLT 2016), PMLR 49, pp. 383-
 [[paper]]
 id = "ghasemian2016"
 family = 2
-order = 11
+order = 12
 authors = "Ghasemian, Zhang, Clauset, Moore, Peel"
 year = "2016"
 title = "Detectability Thresholds and Optimal Algorithms for Community Structure in Dynamic Networks"
@@ -361,7 +369,7 @@ status = "todo"
 [[paper]]
 id = "guedon2016"
 family = 2
-order = 12
+order = 13
 authors = "Guédon, Vershynin"
 year = "2016"
 title = "Community detection in sparse networks via Grothendieck’s inequality"
@@ -373,7 +381,7 @@ status = "todo"
 [[paper]]
 id = "montanari2016"
 family = 2
-order = 13
+order = 14
 authors = "Montanari, Sen"
 year = "2016"
 title = "Semidefinite programs on sparse random graphs and their application to community detection"
@@ -385,7 +393,7 @@ status = "todo"
 [[paper]]
 id = "mossel2016-propagation"
 family = 2
-order = 14
+order = 15
 authors = "Mossel, Neeman, Sly"
 year = "2016"
 title = "Belief propagation, robust reconstruction and optimal recovery of block models"
@@ -397,7 +405,7 @@ status = "todo"
 [[paper]]
 id = "zdeborova2016"
 family = 2
-order = 15
+order = 16
 authors = "Zdeborová, Krzakala"
 year = "2016"
 title = "Statistical physics of inference: thresholds and algorithms"
@@ -409,7 +417,7 @@ status = "todo"
 [[paper]]
 id = "deshpande2017"
 family = 2
-order = 16
+order = 17
 authors = "Deshpande, Abbe, Montanari"
 year = "2017"
 title = "Asymptotic mutual information for the balanced binary stochastic block model"
@@ -421,7 +429,7 @@ status = "todo"
 [[paper]]
 id = "hopkins2017"
 family = 2
-order = 17
+order = 18
 authors = "Hopkins, Steurer"
 year = "2017"
 title = "Efficient Bayesian Estimation from Few Samples: Community Detection and Related Problems"
@@ -433,7 +441,7 @@ status = "todo"
 [[paper]]
 id = "moore2017"
 family = 2
-order = 18
+order = 19
 authors = "Moore"
 year = "2017"
 title = "The Computer Science and Physics of Community Detection: Landscapes, Phase Transitions, and Hardness"
@@ -446,7 +454,7 @@ note = "Bulletin of the European Association for Theoretical Computer Science 12
 [[paper]]
 id = "abbe2018-survey"
 family = 2
-order = 19
+order = 20
 authors = "Abbe"
 year = "2018"
 title = "Community Detection and Stochastic Block Models: Recent Developments"
@@ -460,7 +468,7 @@ starred = true
 [[paper]]
 id = "mossel2018"
 family = 2
-order = 20
+order = 21
 authors = "Mossel, Neeman, Sly"
 year = "2018"
 title = "A Proof of the Block Model Threshold Conjecture"
@@ -473,7 +481,7 @@ starred = true
 [[paper]]
 id = "abbe2018-achievability"
 family = 2
-order = 21
+order = 22
 authors = "Abbe, Sandon"
 year = "2018"
 title = "Proof of the Achievability Conjectures for the General Stochastic Block Model"
@@ -485,7 +493,7 @@ status = "todo"
 [[paper]]
 id = "coja-oghlan2018"
 family = 2
-order = 22
+order = 23
 authors = "Coja-Oghlan, Krzakala, Perkins, Zdeborová"
 year = "2018"
 title = "Information-theoretic thresholds from the cavity method"
@@ -497,7 +505,7 @@ status = "todo"
 [[paper]]
 id = "lelarge2019"
 family = 2
-order = 23
+order = 24
 authors = "Lelarge, Miolane"
 year = "2019"
 title = "Fundamental limits of symmetric low-rank matrix estimation"
@@ -511,25 +519,9 @@ status = "todo"
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "schwarz1978"
-family = 3
-order = 1
-authors = "Schwarz"
-year = "1978"
-title = "Estimating the Dimension of a Model"
-url = "https://doi.org/10.1214/aos/1176344136"
-kind = "theory"
-root = "Schwarz1978"
-status = "formalized"
-repo = "vltanh/lean4-schwarz1978"
-commit = "0fa704aa78024eab204b44b16ef8b19df80a70d8"
-starred = true
-note = "Annals of Statistics 6 (1978), no. 2, pp. 461-464. The paper is about the choice of a model in general, so its formalization is outside the collection. It proves the claims that have a precise statement, those that are false as printed in corrected form."
-
-[[paper]]
 id = "hunter2008"
 family = 3
-order = 2
+order = 1
 authors = "Hunter, Goodreau, Handcock"
 year = "2008"
 title = "Goodness of Fit of Social Network Models"
@@ -541,7 +533,7 @@ status = "todo"
 [[paper]]
 id = "clauset2009"
 family = 3
-order = 3
+order = 2
 authors = "Clauset, Shalizi, Newman"
 year = "2009"
 title = "Power-Law Distributions in Empirical Data"
@@ -554,7 +546,7 @@ starred = true
 [[paper]]
 id = "goldenberg2010"
 family = 3
-order = 4
+order = 3
 authors = "Goldenberg, Zheng, Fienberg, Airoldi"
 year = "2010"
 title = "A Survey of Statistical Network Models"
@@ -566,7 +558,7 @@ status = "todo"
 [[paper]]
 id = "yan2014"
 family = 3
-order = 5
+order = 4
 authors = "Yan et al."
 year = "2014"
 title = "Model selection for degree-corrected block models"
@@ -578,7 +570,7 @@ status = "todo"
 [[paper]]
 id = "valles-catala2018"
 family = 3
-order = 6
+order = 5
 authors = "Vallès-Català, Peixoto, Sales-Pardo, Guimerà"
 year = "2018"
 title = "Consistencies and inconsistencies between model selection and link prediction in networks"
@@ -590,7 +582,7 @@ status = "todo"
 [[paper]]
 id = "broido2019"
 family = 3
-order = 7
+order = 6
 authors = "Broido, Clauset"
 year = "2019"
 title = "Scale-free networks are rare"
@@ -600,79 +592,12 @@ root = "Broido2019"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 4. Information, description length and sampling
-# ---------------------------------------------------------------------------------------------
-
-[[paper]]
-id = "shannon1948"
-family = 4
-order = 1
-authors = "Shannon"
-year = "1948"
-title = "A mathematical theory of communication"
-url = "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
-kind = "theory"
-root = "Shannon1948"
-status = "formalized"
-repo = "vltanh/lean4-shannon1948"
-commit = "a6cf548ed232f488d0420109eb399043f80890fe"
-starred = true
-note = "Bell System Technical Journal 27, in two installments: July 1948 (no. 3, pp. 379-423, Parts I and II) and October 1948 (no. 4, pp. 623-656, Parts III to V, doi 10.1002/j.1538-7305.1948.tb00917.x). The paper is about communication in general, so its formalization is outside the collection, on the packages lean4-markov-chains and lean4-information-theory. It states every numbered theorem, those that are false as printed in corrected form."
-
-[[paper]]
-id = "metropolis1953"
-family = 4
-order = 2
-authors = "Metropolis, Rosenbluth, Rosenbluth, Teller, Teller"
-year = "1953"
-title = "Equation of State Calculations by Fast Computing Machines"
-url = "https://doi.org/10.1063/1.1699114"
-kind = "method"
-root = "Metropolis1953"
-status = "formalized"
-repo = "vltanh/lean4-metropolis1953"
-commit = "0a5cb3fd530f795e669059f2e791044935c28ede"
-note = "J. Chem. Phys. 21 (1953), no. 6, pp. 1087-1092. The paper is about Monte Carlo sampling in general, so its formalization is outside the collection, on the package lean4-cluster-expansion. It proves the claims that have a precise statement, those that are false as printed in corrected form."
-
-[[paper]]
-id = "hastings1970"
-family = 4
-order = 3
-authors = "Hastings"
-year = "1970"
-title = "Monte Carlo sampling methods using Markov chains and their applications"
-url = "https://doi.org/10.1093/biomet/57.1.97"
-kind = "theory+method"
-root = "Hastings1970"
-status = "formalized"
-repo = "vltanh/lean4-hastings1970"
-commit = "ab9a491bfafe5bda231e77f7f951b37d1d6deaca"
-starred = true
-note = "Biometrika 57 (1970), no. 1, pp. 97-109. The paper is about Monte Carlo sampling in general, so its formalization is outside the collection, on the package lean4-markov-chains. It proves the claims that have a precise statement, those that are false as printed in corrected form. lean4-zhang2020 has the Metropolis–Hastings chain on a finite state space as well (External.Hastings1970): detailed balance, stationarity, and convergence for an irreducible aperiodic proposal that proposes the reverse of each move."
-
-[[paper]]
-id = "rissanen1978"
-family = 4
-order = 4
-authors = "Rissanen"
-year = "1978"
-title = "Modeling by shortest data description"
-url = "https://doi.org/10.1016/0005-1098(78)90005-5"
-kind = "theory+method"
-root = "Rissanen1978"
-status = "formalized"
-repo = "vltanh/lean4-rissanen1978"
-commit = "1b00f72ad8272af9be03b73611a27073f50d3882"
-starred = true
-note = "Automatica 14 (1978), no. 5, pp. 465-471. The paper is about modeling in general, so its formalization is outside the collection, on the package lean4-information-theory. It proves the claims that have a precise statement, those that are false as printed in corrected form."
-
-# ---------------------------------------------------------------------------------------------
-# 5. Consistency and growing numbers of blocks
+# 4. Consistency and growing numbers of blocks
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
 id = "von-luxburg2008"
-family = 5
+family = 4
 order = 1
 authors = "von Luxburg, Belkin, Bousquet"
 year = "2008"
@@ -684,7 +609,7 @@ status = "todo"
 
 [[paper]]
 id = "bickel2009"
-family = 5
+family = 4
 order = 2
 authors = "Bickel, Chen"
 year = "2009"
@@ -700,7 +625,7 @@ covered_by = [
 
 [[paper]]
 id = "rohe2011"
-family = 5
+family = 4
 order = 3
 authors = "Rohe, Chatterjee, Yu"
 year = "2011"
@@ -713,7 +638,7 @@ starred = true
 
 [[paper]]
 id = "zhao2011"
-family = 5
+family = 4
 order = 4
 authors = "Zhao, Levina, Zhu"
 year = "2011"
@@ -725,7 +650,7 @@ status = "todo"
 
 [[paper]]
 id = "choi2012"
-family = 5
+family = 4
 order = 5
 authors = "Choi, Wolfe, Airoldi"
 year = "2012"
@@ -737,7 +662,7 @@ status = "todo"
 
 [[paper]]
 id = "zhao2012"
-family = 5
+family = 4
 order = 6
 authors = "Zhao, Levina, Zhu"
 year = "2012"
@@ -751,7 +676,7 @@ note = "Its arXiv version, 1110.3854 (revised 2015), is the published paper with
 
 [[paper]]
 id = "celisse2012"
-family = 5
+family = 4
 order = 7
 authors = "Celisse, Daudin, Pierre"
 year = "2012"
@@ -763,7 +688,7 @@ status = "todo"
 
 [[paper]]
 id = "chaudhuri2012"
-family = 5
+family = 4
 order = 8
 authors = "Chaudhuri, Chung, Tsiatas"
 year = "2012"
@@ -776,7 +701,7 @@ note = "In the 25th Conference on Learning Theory (COLT 2012), PMLR 23, pp. 35.1
 
 [[paper]]
 id = "sussman2012"
-family = 5
+family = 4
 order = 9
 authors = "Sussman, Tang, Fishkind, Priebe"
 year = "2012"
@@ -788,7 +713,7 @@ status = "todo"
 
 [[paper]]
 id = "amini2013"
-family = 5
+family = 4
 order = 10
 authors = "Amini, Chen, Bickel, Levina"
 year = "2013"
@@ -800,7 +725,7 @@ status = "todo"
 
 [[paper]]
 id = "bickel2013"
-family = 5
+family = 4
 order = 11
 authors = "Bickel, Choi, Chang, Zhang"
 year = "2013"
@@ -812,7 +737,7 @@ status = "todo"
 
 [[paper]]
 id = "fishkind2013"
-family = 5
+family = 4
 order = 12
 authors = "Fishkind, Sussman, Tang, Vogelstein, Priebe"
 year = "2013"
@@ -824,7 +749,7 @@ status = "todo"
 
 [[paper]]
 id = "qin2013"
-family = 5
+family = 4
 order = 13
 authors = "Qin, Rohe"
 year = "2013"
@@ -837,7 +762,7 @@ note = "In Advances in Neural Information Processing Systems 26 (NIPS 2013)."
 
 [[paper]]
 id = "rohe2014"
-family = 5
+family = 4
 order = 14
 authors = "Rohe, Qin, Fan"
 year = "2014"
@@ -849,7 +774,7 @@ status = "todo"
 
 [[paper]]
 id = "cai2015"
-family = 5
+family = 4
 order = 15
 authors = "Cai, Li"
 year = "2015"
@@ -861,7 +786,7 @@ status = "todo"
 
 [[paper]]
 id = "score"
-family = 5
+family = 4
 order = 16
 short = "SCORE"
 authors = "Jin"
@@ -874,7 +799,7 @@ status = "todo"
 
 [[paper]]
 id = "lei2015"
-family = 5
+family = 4
 order = 17
 authors = "Lei, Rinaldo"
 year = "2015"
@@ -887,7 +812,7 @@ starred = true
 
 [[paper]]
 id = "joseph2016"
-family = 5
+family = 4
 order = 18
 authors = "Joseph, Yu"
 year = "2016"
@@ -899,7 +824,7 @@ status = "todo"
 
 [[paper]]
 id = "athreya2018"
-family = 5
+family = 4
 order = 19
 authors = "Athreya et al."
 year = "2018"
@@ -912,7 +837,7 @@ note = "Journal of Machine Learning Research 18 (2018), 1-92."
 
 [[paper]]
 id = "zhang2020-variational"
-family = 5
+family = 4
 order = 20
 authors = "Zhang, Zhou"
 year = "2020"
@@ -923,12 +848,12 @@ root = "Zhang2020Variational"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 6. Estimating the number of communities
+# 5. Estimating the number of communities
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
 id = "bickel2016"
-family = 6
+family = 5
 order = 1
 authors = "Bickel, Sarkar"
 year = "2016"
@@ -940,7 +865,7 @@ status = "todo"
 
 [[paper]]
 id = "lei2016"
-family = 6
+family = 5
 order = 2
 authors = "Lei"
 year = "2016"
@@ -952,7 +877,7 @@ status = "todo"
 
 [[paper]]
 id = "wang2017"
-family = 6
+family = 5
 order = 3
 authors = "Wang, Bickel"
 year = "2017"
@@ -965,7 +890,7 @@ starred = true
 
 [[paper]]
 id = "saldana2017"
-family = 6
+family = 5
 order = 4
 authors = "Saldaña, Yu, Feng"
 year = "2017"
@@ -977,7 +902,7 @@ status = "todo"
 
 [[paper]]
 id = "chen2018"
-family = 6
+family = 5
 order = 5
 authors = "Chen, Lei"
 year = "2018"
@@ -990,7 +915,7 @@ starred = true
 
 [[paper]]
 id = "hu2020"
-family = 6
+family = 5
 order = 6
 authors = "Hu, Qin, Yan, Zhao"
 year = "2020"
@@ -1002,7 +927,7 @@ status = "todo"
 
 [[paper]]
 id = "li2020"
-family = 6
+family = 5
 order = 7
 authors = "Li, Levina, Zhu"
 year = "2020"
@@ -1014,7 +939,7 @@ status = "todo"
 
 [[paper]]
 id = "ma2021"
-family = 6
+family = 5
 order = 8
 authors = "Ma, Su, Zhang"
 year = "2021"
@@ -1027,7 +952,7 @@ note = "Journal of Machine Learning Research 22 (2021), 1-63."
 
 [[paper]]
 id = "norros2022"
-family = 6
+family = 5
 order = 9
 authors = "Norros, Reittu, Bazsó"
 year = "2022"
@@ -1039,7 +964,7 @@ status = "todo"
 
 [[paper]]
 id = "jin2023"
-family = 6
+family = 5
 order = 10
 authors = "Jin, Ke, Luo, Wang"
 year = "2023"
@@ -1050,12 +975,12 @@ root = "Jin2023"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 7. Bayesian consistency and posterior sampling
+# 6. Bayesian consistency and posterior sampling
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
 id = "van-der-pas2018"
-family = 7
+family = 6
 order = 1
 authors = "van der Pas, van der Vaart"
 year = "2018"
@@ -1068,7 +993,7 @@ starred = true
 
 [[paper]]
 id = "geng2019"
-family = 7
+family = 6
 order = 2
 authors = "Geng, Bhattacharya, Pati"
 year = "2019"
@@ -1080,7 +1005,7 @@ status = "todo"
 
 [[paper]]
 id = "jiang2021"
-family = 7
+family = 6
 order = 3
 authors = "Jiang, Tokdar"
 year = "2021"
@@ -1093,7 +1018,7 @@ note = "A preprint, on arXiv only (2101.06531)."
 
 [[paper]]
 id = "zhuo2021"
-family = 7
+family = 6
 order = 4
 authors = "Zhuo, Gao"
 year = "2021"
@@ -1105,13 +1030,37 @@ status = "todo"
 note = "Journal of Machine Learning Research 22 (2021), 1-89."
 
 # ---------------------------------------------------------------------------------------------
-# 8. Exact recovery and minimax error
+# 7. Exact recovery and minimax error
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "dyer1989"
-family = 8
+id = "boppana1987"
+family = 7
 order = 1
+authors = "Boppana"
+year = "1987"
+title = "Eigenvalues and graph bisection: An average-case analysis"
+url = "https://doi.org/10.1109/SFCS.1987.22"
+kind = "theory+algorithm"
+root = "Boppana1987"
+status = "todo"
+
+[[paper]]
+id = "bui1987"
+family = 7
+order = 2
+authors = "Bui, Chaudhuri, Leighton, Sipser"
+year = "1987"
+title = "Graph bisection algorithms with good average case behavior"
+url = "https://doi.org/10.1007/BF02579448"
+kind = "theory+algorithm"
+root = "Bui1987"
+status = "todo"
+
+[[paper]]
+id = "dyer1989"
+family = 7
+order = 3
 authors = "Dyer, Frieze"
 year = "1989"
 title = "The solution of some random NP-hard problems in polynomial expected time"
@@ -1122,8 +1071,8 @@ status = "todo"
 
 [[paper]]
 id = "alon1998"
-family = 8
-order = 2
+family = 7
+order = 4
 authors = "Alon, Krivelevich, Sudakov"
 year = "1998"
 title = "Finding a large hidden clique in a random graph"
@@ -1133,9 +1082,21 @@ root = "Alon1998"
 status = "todo"
 
 [[paper]]
+id = "jerrum1998"
+family = 7
+order = 5
+authors = "Jerrum, Sorkin"
+year = "1998"
+title = "The Metropolis algorithm for graph bisection"
+url = "https://doi.org/10.1016/S0166-218X(97)00133-9"
+kind = "theory"
+root = "Jerrum1998"
+status = "todo"
+
+[[paper]]
 id = "condon2001"
-family = 8
-order = 3
+family = 7
+order = 6
 authors = "Condon, Karp"
 year = "2001"
 title = "Algorithms for graph partitioning on the planted partition model"
@@ -1147,8 +1108,8 @@ starred = true
 
 [[paper]]
 id = "mcsherry2001"
-family = 8
-order = 4
+family = 7
+order = 7
 authors = "McSherry"
 year = "2001"
 title = "Spectral partitioning of random graphs"
@@ -1159,9 +1120,21 @@ status = "todo"
 starred = true
 
 [[paper]]
+id = "feige2001"
+family = 7
+order = 8
+authors = "Feige, Kilian"
+year = "2001"
+title = "Heuristics for Semirandom Graph Problems"
+url = "https://doi.org/10.1006/jcss.2001.1773"
+kind = "theory+algorithm"
+root = "Feige2001"
+status = "todo"
+
+[[paper]]
 id = "abbe2014"
-family = 8
-order = 5
+family = 7
+order = 9
 authors = "Abbe, Bandeira, Bracher, Singer"
 year = "2014"
 title = "Decoding Binary Node Labels from Censored Edge Measurements: Phase Transition and Efficient Recovery"
@@ -1172,8 +1145,8 @@ status = "todo"
 
 [[paper]]
 id = "chen2014"
-family = 8
-order = 6
+family = 7
+order = 10
 authors = "Chen, Sanghavi, Xu"
 year = "2014"
 title = "Improved Graph Clustering"
@@ -1184,8 +1157,8 @@ status = "todo"
 
 [[paper]]
 id = "abbe2015"
-family = 8
-order = 7
+family = 7
+order = 11
 authors = "Abbe, Sandon"
 year = "2015"
 title = "Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery"
@@ -1198,8 +1171,8 @@ note = "In the 2015 IEEE 56th Annual Symposium on Foundations of Computer Scienc
 
 [[paper]]
 id = "abbe2015-parameters"
-family = 8
-order = 8
+family = 7
+order = 12
 authors = "Abbe, Sandon"
 year = "2015"
 title = "Recovering communities in the general stochastic block model without knowing the parameters"
@@ -1212,8 +1185,8 @@ note = "In Advances in Neural Information Processing Systems 28 (NIPS 2015)."
 
 [[paper]]
 id = "hajek2015"
-family = 8
-order = 9
+family = 7
+order = 13
 authors = "Hajek, Wu, Xu"
 year = "2015"
 title = "Computational Lower Bounds for Community Detection on Random Graphs"
@@ -1225,8 +1198,8 @@ note = "In the 28th Conference on Learning Theory (COLT 2015), PMLR 40, pp. 899-
 
 [[paper]]
 id = "abbe2016"
-family = 8
-order = 10
+family = 7
+order = 14
 authors = "Abbe, Bandeira, Hall"
 year = "2016"
 title = "Exact Recovery in the Stochastic Block Model"
@@ -1240,8 +1213,8 @@ starred = true
 
 [[paper]]
 id = "zhang2016"
-family = 8
-order = 11
+family = 7
+order = 15
 authors = "Zhang, Zhou"
 year = "2016"
 title = "Minimax Rates of Community Detection in Stochastic Block Models"
@@ -1253,8 +1226,8 @@ starred = true
 
 [[paper]]
 id = "hajek2016"
-family = 8
-order = 12
+family = 7
+order = 16
 authors = "Hajek, Wu, Xu"
 year = "2016"
 title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming"
@@ -1268,8 +1241,8 @@ covered_by = [
 
 [[paper]]
 id = "mossel2016"
-family = 8
-order = 13
+family = 7
+order = 17
 authors = "Mossel, Neeman, Sly"
 year = "2016"
 title = "Consistency thresholds for the planted bisection model"
@@ -1283,8 +1256,8 @@ covered_by = [
 
 [[paper]]
 id = "chen2016"
-family = 8
-order = 14
+family = 7
+order = 18
 authors = "Chen, Xu"
 year = "2016"
 title = "Statistical-Computational Tradeoffs in Planted Problems and Submatrix Localization with a Growing Number of Clusters and Submatrices"
@@ -1296,8 +1269,8 @@ note = "Journal of Machine Learning Research 17 (2016), 1-57."
 
 [[paper]]
 id = "hajek2016-extensions"
-family = 8
-order = 15
+family = 7
+order = 19
 authors = "Hajek, Wu, Xu"
 year = "2016"
 title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming: Extensions"
@@ -1309,8 +1282,8 @@ builds_on = ["hajek2016"]
 
 [[paper]]
 id = "yun2016"
-family = 8
-order = 16
+family = 7
+order = 20
 authors = "Yun, Proutiere"
 year = "2016"
 title = "Optimal Cluster Recovery in the Labeled Stochastic Block Model"
@@ -1322,8 +1295,8 @@ note = "In Advances in Neural Information Processing Systems 29 (NIPS 2016)."
 
 [[paper]]
 id = "gao2017"
-family = 8
-order = 17
+family = 7
+order = 21
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2017"
 title = "Achieving Optimal Misclassification Proportion in Stochastic Block Models"
@@ -1335,8 +1308,8 @@ note = "Journal of Machine Learning Research 18 (2017), 1-45."
 
 [[paper]]
 id = "agarwal2017"
-family = 8
-order = 18
+family = 7
+order = 22
 authors = "Agarwal, Bandeira, Koiliaris, Kolla"
 year = "2017"
 title = "Multisection in the Stochastic Block Model Using Semidefinite Programming"
@@ -1347,8 +1320,8 @@ status = "todo"
 
 [[paper]]
 id = "gao2018"
-family = 8
-order = 19
+family = 7
+order = 23
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2018"
 title = "Community Detection in Degree-Corrected Block Models"
@@ -1359,8 +1332,8 @@ status = "todo"
 
 [[paper]]
 id = "bandeira2018"
-family = 8
-order = 20
+family = 7
+order = 24
 authors = "Bandeira"
 year = "2018"
 title = "Random Laplacian Matrices and Convex Relaxations"
@@ -1374,8 +1347,8 @@ covered_by = [
 
 [[paper]]
 id = "amini2018"
-family = 8
-order = 21
+family = 7
+order = 25
 authors = "Amini, Levina"
 year = "2018"
 title = "On semidefinite relaxations for the block model"
@@ -1386,8 +1359,8 @@ status = "todo"
 
 [[paper]]
 id = "abbe2020"
-family = 8
-order = 22
+family = 7
+order = 26
 authors = "Abbe, Fan, Wang, Zhong"
 year = "2020"
 title = "Entrywise eigenvector analysis of random matrices with low expected rank"
@@ -1398,8 +1371,8 @@ status = "todo"
 
 [[paper]]
 id = "su2020"
-family = 8
-order = 23
+family = 7
+order = 27
 authors = "Su, Wang, Zhang"
 year = "2020"
 title = "Strong Consistency of Spectral Clustering for Stochastic Block Models"
@@ -1410,8 +1383,8 @@ status = "todo"
 
 [[paper]]
 id = "abbe2022"
-family = 8
-order = 24
+family = 7
+order = 28
 authors = "Abbe, Fan, Wang"
 year = "2022"
 title = "An ℓp theory of PCA and spectral clustering"
@@ -1421,13 +1394,25 @@ root = "Abbe2022"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 9. Hierarchical community recovery
+# 8. Hierarchical community recovery
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "dasgupta2016"
-family = 9
+id = "dasgupta2006"
+family = 8
 order = 1
+authors = "Dasgupta, Hopcroft, Kannan, Mitra"
+year = "2006"
+title = "Spectral Clustering by Recursive Partitioning"
+url = "https://doi.org/10.1007/11841036_25"
+kind = "theory+algorithm"
+root = "Dasgupta2006"
+status = "todo"
+
+[[paper]]
+id = "dasgupta2016"
+family = 8
+order = 2
 authors = "Dasgupta"
 year = "2016"
 title = "A cost function for similarity-based hierarchical clustering"
@@ -1439,8 +1424,8 @@ starred = true
 
 [[paper]]
 id = "lyzinski2017"
-family = 9
-order = 2
+family = 8
+order = 3
 authors = "Lyzinski, Tang, Athreya, Park, Priebe"
 year = "2017"
 title = "Community Detection and Classification in Hierarchical Stochastic Blockmodels"
@@ -1451,8 +1436,8 @@ status = "todo"
 
 [[paper]]
 id = "cohen-addad2019"
-family = 9
-order = 3
+family = 8
+order = 4
 authors = "Cohen-Addad, Kanade, Mallmann-Trenn, Mathieu"
 year = "2019"
 title = "Hierarchical Clustering: Objective Functions and Algorithms"
@@ -1463,8 +1448,8 @@ status = "todo"
 
 [[paper]]
 id = "lei2020"
-family = 9
-order = 4
+family = 8
+order = 5
 authors = "Lei, Li, Lou"
 year = "2020"
 title = "Consistency of Spectral Clustering on Hierarchical Stochastic Block Models"
@@ -1476,8 +1461,8 @@ note = "A preprint, on arXiv only (2004.14531)."
 
 [[paper]]
 id = "li2022"
-family = 9
-order = 5
+family = 8
+order = 6
 authors = "Li et al."
 year = "2022"
 title = "Hierarchical Community Detection by Recursive Partitioning"
@@ -1488,8 +1473,8 @@ status = "todo"
 
 [[paper]]
 id = "dreveton2026"
-family = 9
-order = 6
+family = 8
+order = 7
 authors = "Dreveton, Kuroda, Grossglauser, Thiran"
 year = "2026"
 title = "When Does Bottom-Up Beat Top-Down in Hierarchical Community Detection?"
@@ -1499,13 +1484,38 @@ root = "Dreveton2026"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
-# 10. Exponential random graphs and latent spaces
+# 9. Exponential random graphs and latent spaces
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "hoff2002"
-family = 10
+id = "holland1981"
+family = 9
 order = 1
+authors = "Holland, Leinhardt"
+year = "1981"
+title = "An Exponential Family of Probability Distributions for Directed Graphs"
+url = "https://doi.org/10.1080/01621459.1981.10477598"
+kind = "theory+method"
+root = "Holland1981"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "frank1986"
+family = 9
+order = 2
+authors = "Frank, Strauss"
+year = "1986"
+title = "Markov Graphs"
+url = "https://doi.org/10.1080/01621459.1986.10478342"
+kind = "theory"
+root = "Frank1986"
+status = "todo"
+
+[[paper]]
+id = "hoff2002"
+family = 9
+order = 3
 authors = "Hoff, Raftery, Handcock"
 year = "2002"
 title = "Latent Space Approaches to Social Network Analysis"
@@ -1517,8 +1527,8 @@ starred = true
 
 [[paper]]
 id = "park2004"
-family = 10
-order = 2
+family = 9
+order = 4
 authors = "Park, Newman"
 year = "2004"
 title = "Statistical mechanics of networks"
@@ -1529,8 +1539,8 @@ status = "todo"
 
 [[paper]]
 id = "handcock2007"
-family = 10
-order = 3
+family = 9
+order = 5
 authors = "Handcock, Raftery, Tantrum"
 year = "2007"
 title = "Model-Based Clustering for Social Networks"
@@ -1541,8 +1551,8 @@ status = "todo"
 
 [[paper]]
 id = "bhamidi2011"
-family = 10
-order = 4
+family = 9
+order = 6
 authors = "Bhamidi, Bresler, Sly"
 year = "2011"
 title = "Mixing time of exponential random graphs"
@@ -1553,8 +1563,8 @@ status = "todo"
 
 [[paper]]
 id = "chatterjee2011-degrees"
-family = 10
-order = 5
+family = 9
+order = 7
 authors = "Chatterjee, Diaconis, Sly"
 year = "2011"
 title = "Random graphs with a given degree sequence"
@@ -1565,8 +1575,8 @@ status = "todo"
 
 [[paper]]
 id = "chatterjee2013"
-family = 10
-order = 6
+family = 9
+order = 8
 authors = "Chatterjee, Diaconis"
 year = "2013"
 title = "Estimating and understanding exponential random graph models"
@@ -1578,8 +1588,8 @@ starred = true
 
 [[paper]]
 id = "rinaldo2013"
-family = 10
-order = 7
+family = 9
+order = 9
 authors = "Rinaldo, Petrović, Fienberg"
 year = "2013"
 title = "Maximum likelihood estimation in the β-model"
@@ -1590,8 +1600,8 @@ status = "todo"
 
 [[paper]]
 id = "shalizi2013"
-family = 10
-order = 8
+family = 9
+order = 10
 authors = "Shalizi, Rinaldo"
 year = "2013"
 title = "Consistency under sampling of exponential random graph models"

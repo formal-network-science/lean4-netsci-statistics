@@ -26,16 +26,15 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Identifiability and estimation](#1-identifiability-and-estimation) | 11 | 0 | 0 | 0 | 11 |
-| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 23 | 0 | 0 | 0 | 23 |
-| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 7 | 1 | 0 | 0 | 6 |
-| [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 4 | 4 | 0 | 0 | 0 |
-| [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 20 | 0 | 0 | 1 | 19 |
-| [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 10 | 0 | 0 | 0 | 10 |
-| [7. Bayesian consistency and posterior sampling](#7-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 24 | 1 | 0 | 3 | 20 |
-| [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 6 | 0 | 0 | 0 | 6 |
-| [10. Exponential random graphs and latent spaces](#10-exponential-random-graphs-and-latent-spaces) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **117** | **6** | **0** | **4** | **107** |
+| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 24 | 0 | 0 | 0 | 24 |
+| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 6 | 0 | 0 | 0 | 6 |
+| [4. Consistency and growing numbers of blocks](#4-consistency-and-growing-numbers-of-blocks) | 20 | 0 | 0 | 1 | 19 |
+| [5. Estimating the number of communities](#5-estimating-the-number-of-communities) | 10 | 0 | 0 | 0 | 10 |
+| [6. Bayesian consistency and posterior sampling](#6-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
+| [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 28 | 1 | 0 | 3 | 24 |
+| [8. Hierarchical community recovery](#8-hierarchical-community-recovery) | 7 | 0 | 0 | 0 | 7 |
+| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 10 | 0 | 0 | 0 | 10 |
+| **All** | **120** | **1** | **0** | **4** | **115** |
 
 <!-- END catalog:summary -->
 
@@ -71,6 +70,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Evans, Kenyon, Peres, Schulman (2000), [Broadcasting on trees and the Ising model](https://doi.org/10.1214/aoap/1019487349)
 - [ ] Mossel (2004), [Survey: Information flow on trees](https://arxiv.org/abs/math/0406446)
 - [ ] Reichardt, Leone (2008), [(Un)detectable Cluster Structure in Sparse Networks](https://doi.org/10.1103/PhysRevLett.101.078701)
+- [ ] Coja-Oghlan (2010), [Graph Partitioning via Adaptive Spectral Techniques](https://doi.org/10.1017/S0963548309990514)
 - [ ] Sly (2011), [Reconstruction for the Potts model](https://doi.org/10.1214/10-AOP584)
 - [ ] Nadakuditi, Newman (2012), [Graph Spectra and the Detectability of Community Structure in Networks](https://doi.org/10.1103/PhysRevLett.108.188701)
 - [ ] ★ Massoulié (2014), [Community detection thresholds and the weak Ramanujan property](https://doi.org/10.1145/2591796.2591857)
@@ -94,7 +94,6 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Model comparison and statistical diagnostics
 
-- [x] ★ Schwarz (1978), [Estimating the Dimension of a Model](https://doi.org/10.1214/aos/1176344136): [vltanh/lean4-schwarz1978](https://github.com/vltanh/lean4-schwarz1978) (outside the collection)
 - [ ] Hunter, Goodreau, Handcock (2008), [Goodness of Fit of Social Network Models](https://doi.org/10.1198/016214507000000446)
 - [ ] ★ Clauset, Shalizi, Newman (2009), [Power-Law Distributions in Empirical Data](https://doi.org/10.1137/070710111)
 - [ ] Goldenberg, Zheng, Fienberg, Airoldi (2010), [A Survey of Statistical Network Models](https://doi.org/10.1561/2200000005)
@@ -102,14 +101,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Vallès-Català, Peixoto, Sales-Pardo, Guimerà (2018), [Consistencies and inconsistencies between model selection and link prediction in networks](https://doi.org/10.1103/PhysRevE.97.062316)
 - [ ] Broido, Clauset (2019), [Scale-free networks are rare](https://doi.org/10.1038/s41467-019-08746-5)
 
-### 4. Information, description length and sampling
-
-- [x] ★ Shannon (1948), [A mathematical theory of communication](https://doi.org/10.1002/j.1538-7305.1948.tb01338.x): [vltanh/lean4-shannon1948](https://github.com/vltanh/lean4-shannon1948) (outside the collection)
-- [x] Metropolis, Rosenbluth, Rosenbluth, Teller, Teller (1953), [Equation of State Calculations by Fast Computing Machines](https://doi.org/10.1063/1.1699114): [vltanh/lean4-metropolis1953](https://github.com/vltanh/lean4-metropolis1953) (outside the collection)
-- [x] ★ Hastings (1970), [Monte Carlo sampling methods using Markov chains and their applications](https://doi.org/10.1093/biomet/57.1.97): [vltanh/lean4-hastings1970](https://github.com/vltanh/lean4-hastings1970) (outside the collection)
-- [x] ★ Rissanen (1978), [Modeling by shortest data description](https://doi.org/10.1016/0005-1098(78)90005-5): [vltanh/lean4-rissanen1978](https://github.com/vltanh/lean4-rissanen1978) (outside the collection)
-
-### 5. Consistency and growing numbers of blocks
+### 4. Consistency and growing numbers of blocks
 
 - [ ] von Luxburg, Belkin, Bousquet (2008), [Consistency of spectral clustering](https://doi.org/10.1214/009053607000000640)
 - [ ] ★ Bickel, Chen (2009), [A nonparametric view of network models and Newman–Girvan and other modularities](https://doi.org/10.1073/pnas.0907096106), partly covered by lean4-peixoto2012
@@ -132,7 +124,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Athreya et al. (2018), [Statistical Inference on Random Dot Product Graphs: a Survey](https://www.jmlr.org/papers/v18/17-448.html)
 - [ ] Zhang, Zhou (2020), [Theoretical and computational guarantees of mean field variational inference for community detection](https://doi.org/10.1214/19-AOS1898)
 
-### 6. Estimating the number of communities
+### 5. Estimating the number of communities
 
 - [ ] Bickel, Sarkar (2016), [Hypothesis Testing for Automated Community Detection in Networks](https://doi.org/10.1111/rssb.12117)
 - [ ] Lei (2016), [A goodness-of-fit test for stochastic block models](https://doi.org/10.1214/15-AOS1370)
@@ -145,19 +137,23 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Norros, Reittu, Bazsó (2022), [On model selection for dense stochastic block models](https://doi.org/10.1017/apr.2021.29)
 - [ ] Jin, Ke, Luo, Wang (2023), [Optimal Estimation of the Number of Network Communities](https://doi.org/10.1080/01621459.2022.2035736)
 
-### 7. Bayesian consistency and posterior sampling
+### 6. Bayesian consistency and posterior sampling
 
 - [ ] ★ van der Pas, van der Vaart (2018), [Bayesian community detection](https://doi.org/10.1214/17-BA1078)
 - [ ] Geng, Bhattacharya, Pati (2019), [Probabilistic Community Detection With Unknown Number of Communities](https://doi.org/10.1080/01621459.2018.1458618)
 - [ ] Jiang, Tokdar (2021), [Consistent Bayesian Community Detection](https://arxiv.org/abs/2101.06531)
 - [ ] Zhuo, Gao (2021), [Mixing Time of Metropolis-Hastings for Bayesian Community Detection](https://www.jmlr.org/papers/v22/18-770.html)
 
-### 8. Exact recovery and minimax error
+### 7. Exact recovery and minimax error
 
+- [ ] Boppana (1987), [Eigenvalues and graph bisection: An average-case analysis](https://doi.org/10.1109/SFCS.1987.22)
+- [ ] Bui, Chaudhuri, Leighton, Sipser (1987), [Graph bisection algorithms with good average case behavior](https://doi.org/10.1007/BF02579448)
 - [ ] Dyer, Frieze (1989), [The solution of some random NP-hard problems in polynomial expected time](https://doi.org/10.1016/0196-6774(89)90001-1)
 - [ ] Alon, Krivelevich, Sudakov (1998), [Finding a large hidden clique in a random graph](https://doi.org/10.1002/(sici)1098-2418(199810/12)13:3/4<457::aid-rsa14>3.0.co;2-w)
+- [ ] Jerrum, Sorkin (1998), [The Metropolis algorithm for graph bisection](https://doi.org/10.1016/S0166-218X(97)00133-9)
 - [ ] ★ Condon, Karp (2001), [Algorithms for graph partitioning on the planted partition model](https://doi.org/10.1002/1098-2418(200103)18:2<116::aid-rsa1001>3.0.co;2-2)
 - [ ] ★ McSherry (2001), [Spectral partitioning of random graphs](https://doi.org/10.1109/SFCS.2001.959929)
+- [ ] Feige, Kilian (2001), [Heuristics for Semirandom Graph Problems](https://doi.org/10.1006/jcss.2001.1773)
 - [ ] Abbe, Bandeira, Bracher, Singer (2014), [Decoding Binary Node Labels from Censored Edge Measurements: Phase Transition and Efficient Recovery](https://doi.org/10.1109/TNSE.2014.2368716)
 - [ ] Chen, Sanghavi, Xu (2014), [Improved Graph Clustering](https://doi.org/10.1109/TIT.2014.2346205)
 - [ ] ★ Abbe, Sandon (2015), [Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery](https://doi.org/10.1109/FOCS.2015.47)
@@ -179,8 +175,9 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Su, Wang, Zhang (2020), [Strong Consistency of Spectral Clustering for Stochastic Block Models](https://doi.org/10.1109/TIT.2019.2934157)
 - [ ] Abbe, Fan, Wang (2022), [An ℓp theory of PCA and spectral clustering](https://doi.org/10.1214/22-AOS2196)
 
-### 9. Hierarchical community recovery
+### 8. Hierarchical community recovery
 
+- [ ] Dasgupta, Hopcroft, Kannan, Mitra (2006), [Spectral Clustering by Recursive Partitioning](https://doi.org/10.1007/11841036_25)
 - [ ] ★ Dasgupta (2016), [A cost function for similarity-based hierarchical clustering](https://doi.org/10.1145/2897518.2897527)
 - [ ] Lyzinski, Tang, Athreya, Park, Priebe (2017), [Community Detection and Classification in Hierarchical Stochastic Blockmodels](https://doi.org/10.1109/TNSE.2016.2634322)
 - [ ] Cohen-Addad, Kanade, Mallmann-Trenn, Mathieu (2019), [Hierarchical Clustering: Objective Functions and Algorithms](https://doi.org/10.1145/3321386)
@@ -188,8 +185,10 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Li et al. (2022), [Hierarchical Community Detection by Recursive Partitioning](https://doi.org/10.1080/01621459.2020.1833888)
 - [ ] Dreveton, Kuroda, Grossglauser, Thiran (2026), [When Does Bottom-Up Beat Top-Down in Hierarchical Community Detection?](https://doi.org/10.1080/01621459.2025.2569711)
 
-### 10. Exponential random graphs and latent spaces
+### 9. Exponential random graphs and latent spaces
 
+- [ ] ★ Holland, Leinhardt (1981), [An Exponential Family of Probability Distributions for Directed Graphs](https://doi.org/10.1080/01621459.1981.10477598)
+- [ ] Frank, Strauss (1986), [Markov Graphs](https://doi.org/10.1080/01621459.1986.10478342)
 - [ ] ★ Hoff, Raftery, Handcock (2002), [Latent Space Approaches to Social Network Analysis](https://doi.org/10.1198/016214502388618906)
 - [ ] Park, Newman (2004), [Statistical mechanics of networks](https://doi.org/10.1103/PhysRevE.70.066117)
 - [ ] Handcock, Raftery, Tantrum (2007), [Model-Based Clustering for Social Networks](https://doi.org/10.1111/j.1467-985X.2007.00471.x)
