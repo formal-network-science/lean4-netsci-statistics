@@ -520,8 +520,11 @@ title = "Estimating the Dimension of a Model"
 url = "https://doi.org/10.1214/aos/1176344136"
 kind = "theory"
 root = "Schwarz1978"
-status = "todo"
+status = "formalized"
+repo = "vltanh/lean4-schwarz1978"
+commit = "0fa704aa78024eab204b44b16ef8b19df80a70d8"
 starred = true
+note = "Annals of Statistics 6 (1978), no. 2, pp. 461-464. The paper is about the choice of a model in general, so its formalization is outside the collection. It proves the claims that have a precise statement, those that are false as printed in corrected form."
 
 [[paper]]
 id = "hunter2008"

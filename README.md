@@ -27,7 +27,7 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Identifiability and estimation](#1-identifiability-and-estimation) | 11 | 0 | 0 | 0 | 11 |
 | [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 23 | 0 | 0 | 0 | 23 |
-| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 7 | 0 | 0 | 0 | 7 |
+| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 7 | 1 | 0 | 0 | 6 |
 | [4. Information, description length and sampling](#4-information-description-length-and-sampling) | 4 | 4 | 0 | 0 | 0 |
 | [5. Consistency and growing numbers of blocks](#5-consistency-and-growing-numbers-of-blocks) | 20 | 0 | 0 | 1 | 19 |
 | [6. Estimating the number of communities](#6-estimating-the-number-of-communities) | 10 | 0 | 0 | 0 | 10 |
@@ -35,7 +35,7 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [8. Exact recovery and minimax error](#8-exact-recovery-and-minimax-error) | 24 | 1 | 0 | 3 | 20 |
 | [9. Hierarchical community recovery](#9-hierarchical-community-recovery) | 6 | 0 | 0 | 0 | 6 |
 | [10. Exponential random graphs and latent spaces](#10-exponential-random-graphs-and-latent-spaces) | 8 | 0 | 0 | 0 | 8 |
-| **All** | **117** | **5** | **0** | **4** | **108** |
+| **All** | **117** | **6** | **0** | **4** | **107** |
 
 <!-- END catalog:summary -->
 
@@ -94,7 +94,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Model comparison and statistical diagnostics
 
-- [ ] ★ Schwarz (1978), [Estimating the Dimension of a Model](https://doi.org/10.1214/aos/1176344136)
+- [x] ★ Schwarz (1978), [Estimating the Dimension of a Model](https://doi.org/10.1214/aos/1176344136): [vltanh/lean4-schwarz1978](https://github.com/vltanh/lean4-schwarz1978) (outside the collection)
 - [ ] Hunter, Goodreau, Handcock (2008), [Goodness of Fit of Social Network Models](https://doi.org/10.1198/016214507000000446)
 - [ ] ★ Clauset, Shalizi, Newman (2009), [Power-Law Distributions in Empirical Data](https://doi.org/10.1137/070710111)
 - [ ] Goldenberg, Zheng, Fienberg, Airoldi (2010), [A Survey of Statistical Network Models](https://doi.org/10.1561/2200000005)
