@@ -631,7 +631,7 @@ kind = "method"
 root = "Metropolis1953"
 status = "formalized"
 repo = "vltanh/lean4-metropolis1953"
-commit = "30e08523d4d7908168b3bd0cfa0a402a46a1012e"
+commit = "0a5cb3fd530f795e669059f2e791044935c28ede"
 note = "J. Chem. Phys. 21 (1953), no. 6, pp. 1087-1092. The paper is about Monte Carlo sampling in general, so its formalization is outside the collection, on the package lean4-cluster-expansion. It proves the claims that have a precise statement, those that are false as printed in corrected form."
 
 [[paper]]
