@@ -2,7 +2,7 @@
 # estimation, detectability and weak recovery, model comparison and statistical diagnostics,
 # information, description length and sampling, consistency as the number of blocks grows, the
 # number of communities, Bayesian consistency and posterior sampling, exact recovery and minimax
-# error, and hierarchical recovery.
+# error, hierarchical recovery, and exponential random graphs and latent spaces.
 #
 # The citations were checked against Crossref, DataCite, arXiv and the publishers' pages. Each
 # formalization records the exact citation of its paper in its Phase 0, and corrects the entry
@@ -70,14 +70,42 @@ title = "Exact recovery and minimax error"
 id = 9
 title = "Hierarchical community recovery"
 
+[[family]]
+id = 10
+title = "Exponential random graphs and latent spaces"
+
 # ---------------------------------------------------------------------------------------------
 # 1. Identifiability and estimation
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "allman2011"
+id = "garlaschelli2008"
 family = 1
 order = 1
+authors = "Garlaschelli, Loffredo"
+year = "2008"
+title = "Maximum likelihood: Extracting unbiased information from complex networks"
+url = "https://doi.org/10.1103/PhysRevE.78.015101"
+kind = "theory+method"
+root = "Garlaschelli2008"
+status = "todo"
+
+[[paper]]
+id = "allman2009"
+family = 1
+order = 2
+authors = "Allman, Matias, Rhodes"
+year = "2009"
+title = "Identifiability of parameters in latent structure models with many observed variables"
+url = "https://doi.org/10.1214/09-AOS689"
+kind = "theory"
+root = "Allman2009"
+status = "todo"
+
+[[paper]]
+id = "allman2011"
+family = 1
+order = 3
 authors = "Allman, Matias, Rhodes"
 year = "2011"
 title = "Parameter identifiability in a class of random graph mixture models"
@@ -85,11 +113,12 @@ url = "https://doi.org/10.1016/j.jspi.2010.11.022"
 kind = "theory"
 root = "Allman2011"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "bickel2011"
 family = 1
-order = 2
+order = 4
 authors = "Bickel, Chen, Levina"
 year = "2011"
 title = "The method of moments and degree distributions for network models"
@@ -97,11 +126,50 @@ url = "https://doi.org/10.1214/11-AOS904"
 kind = "theory"
 root = "Bickel2011"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "airoldi2013"
+family = 1
+order = 5
+authors = "Airoldi, Costa, Chan"
+year = "2013"
+title = "Stochastic blockmodel approximation of a graphon: Theory and consistent estimation"
+url = "https://arxiv.org/abs/1311.1731"
+kind = "theory+method"
+root = "Airoldi2013"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 26 (NIPS 2013)."
+
+[[paper]]
+id = "wolfe2013"
+family = 1
+order = 6
+authors = "Wolfe, Olhede"
+year = "2013"
+title = "Nonparametric graphon estimation"
+url = "https://arxiv.org/abs/1309.5936"
+kind = "theory"
+root = "Wolfe2013"
+status = "todo"
+note = "A preprint, on arXiv only (1309.5936)."
+
+[[paper]]
+id = "olhede2014"
+family = 1
+order = 7
+authors = "Olhede, Wolfe"
+year = "2014"
+title = "Network histograms and universality of blockmodel approximation"
+url = "https://doi.org/10.1073/pnas.1400374111"
+kind = "theory+method"
+root = "Olhede2014"
+status = "todo"
 
 [[paper]]
 id = "gao2015"
 family = 1
-order = 3
+order = 8
 authors = "Gao, Lu, Zhou"
 year = "2015"
 title = "Rate-optimal graphon estimation"
@@ -109,15 +177,36 @@ url = "https://doi.org/10.1214/15-AOS1354"
 kind = "theory"
 root = "Gao2015"
 status = "todo"
+starred = true
 
-# ---------------------------------------------------------------------------------------------
-# 2. Detectability and weak recovery
-# ---------------------------------------------------------------------------------------------
+[[paper]]
+id = "chatterjee2015"
+family = 1
+order = 9
+authors = "Chatterjee"
+year = "2015"
+title = "Matrix estimation by Universal Singular Value Thresholding"
+url = "https://doi.org/10.1214/14-AOS1272"
+kind = "theory+method"
+root = "Chatterjee2015"
+status = "todo"
+
+[[paper]]
+id = "klopp2017"
+family = 1
+order = 10
+authors = "Klopp, Tsybakov, Verzelen"
+year = "2017"
+title = "Oracle inequalities for network models and sparse graphon estimation"
+url = "https://doi.org/10.1214/16-AOS1454"
+kind = "theory"
+root = "Klopp2017"
+status = "todo"
 
 [[paper]]
 id = "abbe2023"
 family = 1
-order = 4
+order = 11
 authors = "Abbe, Li, Sly"
 year = "2023"
 title = "Learning sparse graphons and the generalized Kesten–Stigum threshold"
@@ -126,10 +215,76 @@ kind = "theory+algorithm"
 root = "Abbe2023"
 status = "todo"
 
+# ---------------------------------------------------------------------------------------------
+# 2. Detectability and weak recovery
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "evans2000"
+family = 2
+order = 1
+authors = "Evans, Kenyon, Peres, Schulman"
+year = "2000"
+title = "Broadcasting on trees and the Ising model"
+url = "https://doi.org/10.1214/aoap/1019487349"
+kind = "theory"
+root = "Evans2000"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "mossel2004"
+family = 2
+order = 2
+authors = "Mossel"
+year = "2004"
+title = "Survey: Information flow on trees"
+url = "https://arxiv.org/abs/math/0406446"
+kind = "survey"
+root = "Mossel2004"
+status = "todo"
+note = "In Graphs, Morphisms and Statistical Physics, DIMACS Series in Discrete Mathematics and Theoretical Computer Science 63 (2004), pp. 155-170."
+
+[[paper]]
+id = "reichardt2008"
+family = 2
+order = 3
+authors = "Reichardt, Leone"
+year = "2008"
+title = "(Un)detectable Cluster Structure in Sparse Networks"
+url = "https://doi.org/10.1103/PhysRevLett.101.078701"
+kind = "theory"
+root = "Reichardt2008"
+status = "todo"
+
+[[paper]]
+id = "sly2011"
+family = 2
+order = 4
+authors = "Sly"
+year = "2011"
+title = "Reconstruction for the Potts model"
+url = "https://doi.org/10.1214/10-AOP584"
+kind = "theory"
+root = "Sly2011"
+status = "todo"
+
+[[paper]]
+id = "nadakuditi2012"
+family = 2
+order = 5
+authors = "Nadakuditi, Newman"
+year = "2012"
+title = "Graph Spectra and the Detectability of Community Structure in Networks"
+url = "https://doi.org/10.1103/PhysRevLett.108.188701"
+kind = "theory"
+root = "Nadakuditi2012"
+status = "todo"
+
 [[paper]]
 id = "massoulie2014"
 family = 2
-order = 1
+order = 6
 authors = "Massoulié"
 year = "2014"
 title = "Community detection thresholds and the weak Ramanujan property"
@@ -141,9 +296,21 @@ note = "In the Proceedings of the 46th Annual ACM Symposium on Theory of Computi
 starred = true
 
 [[paper]]
+id = "arias-castro2014"
+family = 2
+order = 7
+authors = "Arias-Castro, Verzelen"
+year = "2014"
+title = "Community detection in dense random networks"
+url = "https://doi.org/10.1214/14-AOS1208"
+kind = "theory"
+root = "AriasCastro2014"
+status = "todo"
+
+[[paper]]
 id = "mossel2015"
 family = 2
-order = 2
+order = 8
 authors = "Mossel, Neeman, Sly"
 year = "2015"
 title = "Reconstruction and estimation in the planted partition model"
@@ -151,11 +318,135 @@ url = "https://doi.org/10.1007/s00440-014-0576-6"
 kind = "theory"
 root = "Mossel2015"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "chin2015"
+family = 2
+order = 9
+authors = "Chin, Rao, Vu"
+year = "2015"
+title = "Stochastic Block Model and Community Detection in Sparse Graphs: A spectral algorithm with optimal rate of recovery"
+url = "https://proceedings.mlr.press/v40/Chin15.html"
+kind = "theory+algorithm"
+root = "Chin2015"
+status = "todo"
+note = "In the 28th Conference on Learning Theory (COLT 2015), PMLR 40, pp. 391-423."
+
+[[paper]]
+id = "banks2016"
+family = 2
+order = 10
+authors = "Banks, Moore, Neeman, Netrapalli"
+year = "2016"
+title = "Information-theoretic thresholds for community detection in sparse networks"
+url = "https://proceedings.mlr.press/v49/banks16.html"
+kind = "theory"
+root = "Banks2016"
+status = "todo"
+note = "In the 29th Conference on Learning Theory (COLT 2016), PMLR 49, pp. 383-416."
+
+[[paper]]
+id = "ghasemian2016"
+family = 2
+order = 11
+authors = "Ghasemian, Zhang, Clauset, Moore, Peel"
+year = "2016"
+title = "Detectability Thresholds and Optimal Algorithms for Community Structure in Dynamic Networks"
+url = "https://doi.org/10.1103/PhysRevX.6.031005"
+kind = "theory+method"
+root = "Ghasemian2016"
+status = "todo"
+
+[[paper]]
+id = "guedon2016"
+family = 2
+order = 12
+authors = "Guédon, Vershynin"
+year = "2016"
+title = "Community detection in sparse networks via Grothendieck’s inequality"
+url = "https://doi.org/10.1007/s00440-015-0659-z"
+kind = "theory+algorithm"
+root = "Guedon2016"
+status = "todo"
+
+[[paper]]
+id = "montanari2016"
+family = 2
+order = 13
+authors = "Montanari, Sen"
+year = "2016"
+title = "Semidefinite programs on sparse random graphs and their application to community detection"
+url = "https://doi.org/10.1145/2897518.2897548"
+kind = "theory+algorithm"
+root = "Montanari2016"
+status = "todo"
+
+[[paper]]
+id = "mossel2016-propagation"
+family = 2
+order = 14
+authors = "Mossel, Neeman, Sly"
+year = "2016"
+title = "Belief propagation, robust reconstruction and optimal recovery of block models"
+url = "https://doi.org/10.1214/15-AAP1145"
+kind = "theory+algorithm"
+root = "Mossel2016Propagation"
+status = "todo"
+
+[[paper]]
+id = "zdeborova2016"
+family = 2
+order = 15
+authors = "Zdeborová, Krzakala"
+year = "2016"
+title = "Statistical physics of inference: thresholds and algorithms"
+url = "https://doi.org/10.1080/00018732.2016.1211393"
+kind = "survey"
+root = "Zdeborova2016"
+status = "todo"
+
+[[paper]]
+id = "deshpande2017"
+family = 2
+order = 16
+authors = "Deshpande, Abbe, Montanari"
+year = "2017"
+title = "Asymptotic mutual information for the balanced binary stochastic block model"
+url = "https://doi.org/10.1093/imaiai/iaw017"
+kind = "theory"
+root = "Deshpande2017"
+status = "todo"
+
+[[paper]]
+id = "hopkins2017"
+family = 2
+order = 17
+authors = "Hopkins, Steurer"
+year = "2017"
+title = "Efficient Bayesian Estimation from Few Samples: Community Detection and Related Problems"
+url = "https://doi.org/10.1109/FOCS.2017.42"
+kind = "theory+algorithm"
+root = "Hopkins2017"
+status = "todo"
+
+[[paper]]
+id = "moore2017"
+family = 2
+order = 18
+authors = "Moore"
+year = "2017"
+title = "The Computer Science and Physics of Community Detection: Landscapes, Phase Transitions, and Hardness"
+url = "https://arxiv.org/abs/1702.00467"
+kind = "survey"
+root = "Moore2017"
+status = "todo"
+note = "Bulletin of the European Association for Theoretical Computer Science 121 (2017)."
 
 [[paper]]
 id = "abbe2018-survey"
 family = 2
-order = 3
+order = 19
 authors = "Abbe"
 year = "2018"
 title = "Community Detection and Stochastic Block Models: Recent Developments"
@@ -169,7 +460,7 @@ starred = true
 [[paper]]
 id = "mossel2018"
 family = 2
-order = 4
+order = 20
 authors = "Mossel, Neeman, Sly"
 year = "2018"
 title = "A Proof of the Block Model Threshold Conjecture"
@@ -179,14 +470,10 @@ root = "Mossel2018"
 status = "todo"
 starred = true
 
-# ---------------------------------------------------------------------------------------------
-# 3. Model comparison and statistical diagnostics
-# ---------------------------------------------------------------------------------------------
-
 [[paper]]
 id = "abbe2018-achievability"
 family = 2
-order = 5
+order = 21
 authors = "Abbe, Sandon"
 year = "2018"
 title = "Proof of the Achievability Conjectures for the General Stochastic Block Model"
@@ -196,9 +483,62 @@ root = "Abbe2018Achievability"
 status = "todo"
 
 [[paper]]
-id = "clauset2009"
+id = "coja-oghlan2018"
+family = 2
+order = 22
+authors = "Coja-Oghlan, Krzakala, Perkins, Zdeborová"
+year = "2018"
+title = "Information-theoretic thresholds from the cavity method"
+url = "https://doi.org/10.1016/j.aim.2018.05.029"
+kind = "theory"
+root = "CojaOghlan2018"
+status = "todo"
+
+[[paper]]
+id = "lelarge2019"
+family = 2
+order = 23
+authors = "Lelarge, Miolane"
+year = "2019"
+title = "Fundamental limits of symmetric low-rank matrix estimation"
+url = "https://doi.org/10.1007/s00440-018-0845-x"
+kind = "theory"
+root = "Lelarge2019"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 3. Model comparison and statistical diagnostics
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "schwarz1978"
 family = 3
 order = 1
+authors = "Schwarz"
+year = "1978"
+title = "Estimating the Dimension of a Model"
+url = "https://doi.org/10.1214/aos/1176344136"
+kind = "theory"
+root = "Schwarz1978"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "hunter2008"
+family = 3
+order = 2
+authors = "Hunter, Goodreau, Handcock"
+year = "2008"
+title = "Goodness of Fit of Social Network Models"
+url = "https://doi.org/10.1198/016214507000000446"
+kind = "method+empirical"
+root = "Hunter2008"
+status = "todo"
+
+[[paper]]
+id = "clauset2009"
+family = 3
+order = 3
 authors = "Clauset, Shalizi, Newman"
 year = "2009"
 title = "Power-Law Distributions in Empirical Data"
@@ -206,11 +546,24 @@ url = "https://doi.org/10.1137/070710111"
 kind = "theory+method"
 root = "Clauset2009"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "goldenberg2010"
+family = 3
+order = 4
+authors = "Goldenberg, Zheng, Fienberg, Airoldi"
+year = "2010"
+title = "A Survey of Statistical Network Models"
+url = "https://doi.org/10.1561/2200000005"
+kind = "survey"
+root = "Goldenberg2010"
+status = "todo"
 
 [[paper]]
 id = "yan2014"
 family = 3
-order = 2
+order = 5
 authors = "Yan et al."
 year = "2014"
 title = "Model selection for degree-corrected block models"
@@ -222,13 +575,25 @@ status = "todo"
 [[paper]]
 id = "valles-catala2018"
 family = 3
-order = 3
+order = 6
 authors = "Vallès-Català, Peixoto, Sales-Pardo, Guimerà"
 year = "2018"
 title = "Consistencies and inconsistencies between model selection and link prediction in networks"
 url = "https://doi.org/10.1103/PhysRevE.97.062316"
 kind = "empirical"
 root = "VallesCatala2018"
+status = "todo"
+
+[[paper]]
+id = "broido2019"
+family = 3
+order = 7
+authors = "Broido, Clauset"
+year = "2019"
+title = "Scale-free networks are rare"
+url = "https://doi.org/10.1038/s41467-019-08746-5"
+kind = "empirical"
+root = "Broido2019"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -248,12 +613,25 @@ root = "Shannon1948"
 status = "formalized"
 repo = "vltanh/lean4-shannon1948"
 commit = "a6cf548ed232f488d0420109eb399043f80890fe"
+starred = true
 note = "Bell System Technical Journal 27, in two installments: July 1948 (no. 3, pp. 379-423, Parts I and II) and October 1948 (no. 4, pp. 623-656, Parts III to V, doi 10.1002/j.1538-7305.1948.tb00917.x). The paper is about communication in general, so its formalization is outside the collection, on the packages lean4-markov-chains and lean4-information-theory. It states every numbered theorem, those that are false as printed in corrected form."
+
+[[paper]]
+id = "metropolis1953"
+family = 4
+order = 2
+authors = "Metropolis, Rosenbluth, Rosenbluth, Teller, Teller"
+year = "1953"
+title = "Equation of State Calculations by Fast Computing Machines"
+url = "https://doi.org/10.1063/1.1699114"
+kind = "method"
+root = "Metropolis1953"
+status = "todo"
 
 [[paper]]
 id = "hastings1970"
 family = 4
-order = 2
+order = 3
 authors = "Hastings"
 year = "1970"
 title = "Monte Carlo sampling methods using Markov chains and their applications"
@@ -263,12 +641,13 @@ root = "Hastings1970"
 status = "formalized"
 repo = "vltanh/lean4-hastings1970"
 commit = "fe24872c2583cf8f3f37b91ee2e68152e197e84d"
+starred = true
 note = "Biometrika 57 (1970), no. 1, pp. 97-109. The paper is about Monte Carlo sampling in general, so its formalization is outside the collection, on the package lean4-markov-chains. It proves the claims that have a precise statement, those that are false as printed in corrected form. lean4-zhang2020 has the Metropolis–Hastings chain on a finite state space as well (External.Hastings1970): detailed balance, stationarity, and convergence for an irreducible aperiodic proposal that proposes the reverse of each move."
 
 [[paper]]
 id = "rissanen1978"
 family = 4
-order = 3
+order = 4
 authors = "Rissanen"
 year = "1978"
 title = "Modeling by shortest data description"
@@ -283,9 +662,21 @@ starred = true
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "bickel2009"
+id = "von-luxburg2008"
 family = 5
 order = 1
+authors = "von Luxburg, Belkin, Bousquet"
+year = "2008"
+title = "Consistency of spectral clustering"
+url = "https://doi.org/10.1214/009053607000000640"
+kind = "theory"
+root = "VonLuxburg2008"
+status = "todo"
+
+[[paper]]
+id = "bickel2009"
+family = 5
+order = 2
 authors = "Bickel, Chen"
 year = "2009"
 title = "A nonparametric view of network models and Newman–Girvan and other modularities"
@@ -299,9 +690,34 @@ covered_by = [
 ]
 
 [[paper]]
+id = "rohe2011"
+family = 5
+order = 3
+authors = "Rohe, Chatterjee, Yu"
+year = "2011"
+title = "Spectral clustering and the high-dimensional stochastic blockmodel"
+url = "https://doi.org/10.1214/11-AOS887"
+kind = "theory"
+root = "Rohe2011"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "zhao2011"
+family = 5
+order = 4
+authors = "Zhao, Levina, Zhu"
+year = "2011"
+title = "Community extraction for social networks"
+url = "https://doi.org/10.1073/pnas.1006642108"
+kind = "theory+method"
+root = "Zhao2011"
+status = "todo"
+
+[[paper]]
 id = "choi2012"
 family = 5
-order = 2
+order = 5
 authors = "Choi, Wolfe, Airoldi"
 year = "2012"
 title = "Stochastic blockmodels with a growing number of classes"
@@ -313,7 +729,7 @@ status = "todo"
 [[paper]]
 id = "zhao2012"
 family = 5
-order = 3
+order = 6
 authors = "Zhao, Levina, Zhu"
 year = "2012"
 title = "Consistency of community detection in networks under degree-corrected stochastic block models"
@@ -321,12 +737,99 @@ url = "https://doi.org/10.1214/12-AOS1036"
 kind = "theory"
 root = "Zhao2012"
 status = "todo"
+starred = true
 note = "Its arXiv version, 1110.3854 (revised 2015), is the published paper with corrections."
+
+[[paper]]
+id = "celisse2012"
+family = 5
+order = 7
+authors = "Celisse, Daudin, Pierre"
+year = "2012"
+title = "Consistency of maximum-likelihood and variational estimators in the stochastic block model"
+url = "https://doi.org/10.1214/12-EJS729"
+kind = "theory"
+root = "Celisse2012"
+status = "todo"
+
+[[paper]]
+id = "chaudhuri2012"
+family = 5
+order = 8
+authors = "Chaudhuri, Chung, Tsiatas"
+year = "2012"
+title = "Spectral Clustering of Graphs with General Degrees in the Extended Planted Partition Model"
+url = "https://proceedings.mlr.press/v23/chaudhuri12.html"
+kind = "theory+algorithm"
+root = "Chaudhuri2012"
+status = "todo"
+note = "In the 25th Conference on Learning Theory (COLT 2012), PMLR 23, pp. 35.1-35.23."
+
+[[paper]]
+id = "sussman2012"
+family = 5
+order = 9
+authors = "Sussman, Tang, Fishkind, Priebe"
+year = "2012"
+title = "A Consistent Adjacency Spectral Embedding for Stochastic Blockmodel Graphs"
+url = "https://doi.org/10.1080/01621459.2012.699795"
+kind = "theory"
+root = "Sussman2012"
+status = "todo"
+
+[[paper]]
+id = "amini2013"
+family = 5
+order = 10
+authors = "Amini, Chen, Bickel, Levina"
+year = "2013"
+title = "Pseudo-likelihood methods for community detection in large sparse networks"
+url = "https://doi.org/10.1214/13-AOS1138"
+kind = "theory+method"
+root = "Amini2013"
+status = "todo"
+
+[[paper]]
+id = "bickel2013"
+family = 5
+order = 11
+authors = "Bickel, Choi, Chang, Zhang"
+year = "2013"
+title = "Asymptotic normality of maximum likelihood and its variational approximation for stochastic blockmodels"
+url = "https://doi.org/10.1214/13-AOS1124"
+kind = "theory"
+root = "Bickel2013"
+status = "todo"
+
+[[paper]]
+id = "fishkind2013"
+family = 5
+order = 12
+authors = "Fishkind, Sussman, Tang, Vogelstein, Priebe"
+year = "2013"
+title = "Consistent Adjacency-Spectral Partitioning for the Stochastic Block Model When the Model Parameters Are Unknown"
+url = "https://doi.org/10.1137/120875600"
+kind = "theory"
+root = "Fishkind2013"
+status = "todo"
+
+[[paper]]
+id = "qin2013"
+family = 5
+order = 13
+authors = "Qin, Rohe"
+year = "2013"
+title = "Regularized Spectral Clustering under the Degree-Corrected Stochastic Blockmodel"
+url = "https://arxiv.org/abs/1309.4111"
+kind = "theory+method"
+root = "Qin2013"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 26 (NIPS 2013)."
 
 [[paper]]
 id = "rohe2014"
 family = 5
-order = 4
+order = 14
 authors = "Rohe, Qin, Fan"
 year = "2014"
 title = "The Highest Dimensional Stochastic Blockmodel with a Regularized Estimator"
@@ -335,14 +838,113 @@ kind = "theory+method"
 root = "Rohe2014"
 status = "todo"
 
+[[paper]]
+id = "cai2015"
+family = 5
+order = 15
+authors = "Cai, Li"
+year = "2015"
+title = "Robust and computationally feasible community detection in the presence of arbitrary outlier nodes"
+url = "https://doi.org/10.1214/14-AOS1290"
+kind = "theory+method"
+root = "Cai2015"
+status = "todo"
+
+[[paper]]
+id = "score"
+family = 5
+order = 16
+short = "SCORE"
+authors = "Jin"
+year = "2015"
+title = "Fast community detection by SCORE"
+url = "https://doi.org/10.1214/14-AOS1265"
+kind = "theory+method"
+root = "Score"
+status = "todo"
+
+[[paper]]
+id = "lei2015"
+family = 5
+order = 17
+authors = "Lei, Rinaldo"
+year = "2015"
+title = "Consistency of spectral clustering in stochastic block models"
+url = "https://doi.org/10.1214/14-AOS1274"
+kind = "theory"
+root = "Lei2015"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "joseph2016"
+family = 5
+order = 18
+authors = "Joseph, Yu"
+year = "2016"
+title = "Impact of regularization on spectral clustering"
+url = "https://doi.org/10.1214/16-AOS1447"
+kind = "theory"
+root = "Joseph2016"
+status = "todo"
+
+[[paper]]
+id = "athreya2018"
+family = 5
+order = 19
+authors = "Athreya et al."
+year = "2018"
+title = "Statistical Inference on Random Dot Product Graphs: a Survey"
+url = "https://www.jmlr.org/papers/v18/17-448.html"
+kind = "survey"
+root = "Athreya2018"
+status = "todo"
+note = "Journal of Machine Learning Research 18 (2018), 1-92."
+
+[[paper]]
+id = "zhang2020-variational"
+family = 5
+order = 20
+authors = "Zhang, Zhou"
+year = "2020"
+title = "Theoretical and computational guarantees of mean field variational inference for community detection"
+url = "https://doi.org/10.1214/19-AOS1898"
+kind = "theory"
+root = "Zhang2020Variational"
+status = "todo"
+
 # ---------------------------------------------------------------------------------------------
 # 6. Estimating the number of communities
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "wang2017"
+id = "bickel2016"
 family = 6
 order = 1
+authors = "Bickel, Sarkar"
+year = "2016"
+title = "Hypothesis Testing for Automated Community Detection in Networks"
+url = "https://doi.org/10.1111/rssb.12117"
+kind = "theory+method"
+root = "Bickel2016"
+status = "todo"
+
+[[paper]]
+id = "lei2016"
+family = 6
+order = 2
+authors = "Lei"
+year = "2016"
+title = "A goodness-of-fit test for stochastic block models"
+url = "https://doi.org/10.1214/15-AOS1370"
+kind = "theory+method"
+root = "Lei2016"
+status = "todo"
+
+[[paper]]
+id = "wang2017"
+family = 6
+order = 3
 authors = "Wang, Bickel"
 year = "2017"
 title = "Likelihood-based model selection for stochastic block models"
@@ -350,11 +952,37 @@ url = "https://doi.org/10.1214/16-AOS1457"
 kind = "theory+method"
 root = "Wang2017"
 status = "todo"
+starred = true
+
+[[paper]]
+id = "saldana2017"
+family = 6
+order = 4
+authors = "Saldaña, Yu, Feng"
+year = "2017"
+title = "How Many Communities Are There?"
+url = "https://doi.org/10.1080/10618600.2015.1096790"
+kind = "theory+method"
+root = "Saldana2017"
+status = "todo"
+
+[[paper]]
+id = "chen2018"
+family = 6
+order = 5
+authors = "Chen, Lei"
+year = "2018"
+title = "Network Cross-Validation for Determining the Number of Communities in Network Data"
+url = "https://doi.org/10.1080/01621459.2016.1246365"
+kind = "theory+method"
+root = "Chen2018"
+status = "todo"
+starred = true
 
 [[paper]]
 id = "hu2020"
 family = 6
-order = 2
+order = 6
 authors = "Hu, Qin, Yan, Zhao"
 year = "2020"
 title = "Corrected Bayesian Information Criterion for Stochastic Block Models"
@@ -364,9 +992,21 @@ root = "Hu2020"
 status = "todo"
 
 [[paper]]
+id = "li2020"
+family = 6
+order = 7
+authors = "Li, Levina, Zhu"
+year = "2020"
+title = "Network cross-validation by edge sampling"
+url = "https://doi.org/10.1093/biomet/asaa006"
+kind = "theory+method"
+root = "Li2020"
+status = "todo"
+
+[[paper]]
 id = "ma2021"
 family = 6
-order = 3
+order = 8
 authors = "Ma, Su, Zhang"
 year = "2021"
 title = "Determining the Number of Communities in Degree-corrected Stochastic Block Models"
@@ -379,13 +1019,25 @@ note = "Journal of Machine Learning Research 22 (2021), 1-63."
 [[paper]]
 id = "norros2022"
 family = 6
-order = 4
+order = 9
 authors = "Norros, Reittu, Bazsó"
 year = "2022"
 title = "On model selection for dense stochastic block models"
 url = "https://doi.org/10.1017/apr.2021.29"
 kind = "theory"
 root = "Norros2022"
+status = "todo"
+
+[[paper]]
+id = "jin2023"
+family = 6
+order = 10
+authors = "Jin, Ke, Luo, Wang"
+year = "2023"
+title = "Optimal Estimation of the Number of Network Communities"
+url = "https://doi.org/10.1080/01621459.2022.2035736"
+kind = "theory+method"
+root = "Jin2023"
 status = "todo"
 
 # ---------------------------------------------------------------------------------------------
@@ -403,6 +1055,7 @@ url = "https://doi.org/10.1214/17-BA1078"
 kind = "theory"
 root = "VanDerPas2018"
 status = "todo"
+starred = true
 
 [[paper]]
 id = "geng2019"
@@ -447,9 +1100,83 @@ note = "Journal of Machine Learning Research 22 (2021), 1-89."
 # ---------------------------------------------------------------------------------------------
 
 [[paper]]
-id = "abbe2015"
+id = "dyer1989"
 family = 8
 order = 1
+authors = "Dyer, Frieze"
+year = "1989"
+title = "The solution of some random NP-hard problems in polynomial expected time"
+url = "https://doi.org/10.1016/0196-6774(89)90001-1"
+kind = "theory+algorithm"
+root = "Dyer1989"
+status = "todo"
+
+[[paper]]
+id = "alon1998"
+family = 8
+order = 2
+authors = "Alon, Krivelevich, Sudakov"
+year = "1998"
+title = "Finding a large hidden clique in a random graph"
+url = "https://doi.org/10.1002/(sici)1098-2418(199810/12)13:3/4<457::aid-rsa14>3.0.co;2-w"
+kind = "theory+algorithm"
+root = "Alon1998"
+status = "todo"
+
+[[paper]]
+id = "condon2001"
+family = 8
+order = 3
+authors = "Condon, Karp"
+year = "2001"
+title = "Algorithms for graph partitioning on the planted partition model"
+url = "https://doi.org/10.1002/1098-2418(200103)18:2<116::aid-rsa1001>3.0.co;2-2"
+kind = "theory+algorithm"
+root = "Condon2001"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "mcsherry2001"
+family = 8
+order = 4
+authors = "McSherry"
+year = "2001"
+title = "Spectral partitioning of random graphs"
+url = "https://doi.org/10.1109/SFCS.2001.959929"
+kind = "theory+algorithm"
+root = "Mcsherry2001"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "abbe2014"
+family = 8
+order = 5
+authors = "Abbe, Bandeira, Bracher, Singer"
+year = "2014"
+title = "Decoding Binary Node Labels from Censored Edge Measurements: Phase Transition and Efficient Recovery"
+url = "https://doi.org/10.1109/TNSE.2014.2368716"
+kind = "theory"
+root = "Abbe2014"
+status = "todo"
+
+[[paper]]
+id = "chen2014"
+family = 8
+order = 6
+authors = "Chen, Sanghavi, Xu"
+year = "2014"
+title = "Improved Graph Clustering"
+url = "https://doi.org/10.1109/TIT.2014.2346205"
+kind = "theory+algorithm"
+root = "Chen2014"
+status = "todo"
+
+[[paper]]
+id = "abbe2015"
+family = 8
+order = 7
 authors = "Abbe, Sandon"
 year = "2015"
 title = "Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery"
@@ -457,12 +1184,40 @@ url = "https://doi.org/10.1109/FOCS.2015.47"
 kind = "theory+algorithm"
 root = "Abbe2015"
 status = "todo"
+starred = true
 note = "In the 2015 IEEE 56th Annual Symposium on Foundations of Computer Science (FOCS 2015), pp. 670-688."
+
+[[paper]]
+id = "abbe2015-parameters"
+family = 8
+order = 8
+authors = "Abbe, Sandon"
+year = "2015"
+title = "Recovering communities in the general stochastic block model without knowing the parameters"
+url = "https://arxiv.org/abs/1506.03729"
+kind = "theory+algorithm"
+root = "Abbe2015Parameters"
+status = "todo"
+builds_on = ["abbe2015"]
+note = "In Advances in Neural Information Processing Systems 28 (NIPS 2015)."
+
+[[paper]]
+id = "hajek2015"
+family = 8
+order = 9
+authors = "Hajek, Wu, Xu"
+year = "2015"
+title = "Computational Lower Bounds for Community Detection on Random Graphs"
+url = "https://proceedings.mlr.press/v40/Hajek15.html"
+kind = "theory"
+root = "Hajek2015"
+status = "todo"
+note = "In the 28th Conference on Learning Theory (COLT 2015), PMLR 40, pp. 899-928."
 
 [[paper]]
 id = "abbe2016"
 family = 8
-order = 2
+order = 10
 authors = "Abbe, Bandeira, Hall"
 year = "2016"
 title = "Exact Recovery in the Stochastic Block Model"
@@ -477,7 +1232,7 @@ starred = true
 [[paper]]
 id = "zhang2016"
 family = 8
-order = 3
+order = 11
 authors = "Zhang, Zhou"
 year = "2016"
 title = "Minimax Rates of Community Detection in Stochastic Block Models"
@@ -490,7 +1245,7 @@ starred = true
 [[paper]]
 id = "hajek2016"
 family = 8
-order = 4
+order = 12
 authors = "Hajek, Wu, Xu"
 year = "2016"
 title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming"
@@ -505,7 +1260,7 @@ covered_by = [
 [[paper]]
 id = "mossel2016"
 family = 8
-order = 5
+order = 13
 authors = "Mossel, Neeman, Sly"
 year = "2016"
 title = "Consistency thresholds for the planted bisection model"
@@ -518,9 +1273,48 @@ covered_by = [
 ]
 
 [[paper]]
+id = "chen2016"
+family = 8
+order = 14
+authors = "Chen, Xu"
+year = "2016"
+title = "Statistical-Computational Tradeoffs in Planted Problems and Submatrix Localization with a Growing Number of Clusters and Submatrices"
+url = "https://www.jmlr.org/papers/v17/14-330.html"
+kind = "theory+algorithm"
+root = "Chen2016"
+status = "todo"
+note = "Journal of Machine Learning Research 17 (2016), 1-57."
+
+[[paper]]
+id = "hajek2016-extensions"
+family = 8
+order = 15
+authors = "Hajek, Wu, Xu"
+year = "2016"
+title = "Achieving Exact Cluster Recovery Threshold via Semidefinite Programming: Extensions"
+url = "https://doi.org/10.1109/TIT.2016.2594812"
+kind = "theory+algorithm"
+root = "Hajek2016Extensions"
+status = "todo"
+builds_on = ["hajek2016"]
+
+[[paper]]
+id = "yun2016"
+family = 8
+order = 16
+authors = "Yun, Proutiere"
+year = "2016"
+title = "Optimal Cluster Recovery in the Labeled Stochastic Block Model"
+url = "https://arxiv.org/abs/1510.05956"
+kind = "theory+algorithm"
+root = "Yun2016"
+status = "todo"
+note = "In Advances in Neural Information Processing Systems 29 (NIPS 2016)."
+
+[[paper]]
 id = "gao2017"
 family = 8
-order = 6
+order = 17
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2017"
 title = "Achieving Optimal Misclassification Proportion in Stochastic Block Models"
@@ -531,9 +1325,21 @@ status = "todo"
 note = "Journal of Machine Learning Research 18 (2017), 1-45."
 
 [[paper]]
+id = "agarwal2017"
+family = 8
+order = 18
+authors = "Agarwal, Bandeira, Koiliaris, Kolla"
+year = "2017"
+title = "Multisection in the Stochastic Block Model Using Semidefinite Programming"
+url = "https://doi.org/10.1007/978-3-319-69802-1_4"
+kind = "theory+algorithm"
+root = "Agarwal2017"
+status = "todo"
+
+[[paper]]
 id = "gao2018"
 family = 8
-order = 7
+order = 19
 authors = "Gao, Ma, Zhang, Zhou"
 year = "2018"
 title = "Community Detection in Degree-Corrected Block Models"
@@ -542,14 +1348,10 @@ kind = "theory+algorithm"
 root = "Gao2018"
 status = "todo"
 
-# ---------------------------------------------------------------------------------------------
-# 9. Hierarchical community recovery
-# ---------------------------------------------------------------------------------------------
-
 [[paper]]
 id = "bandeira2018"
 family = 8
-order = 8
+order = 20
 authors = "Bandeira"
 year = "2018"
 title = "Random Laplacian Matrices and Convex Relaxations"
@@ -562,9 +1364,21 @@ covered_by = [
 ]
 
 [[paper]]
+id = "amini2018"
+family = 8
+order = 21
+authors = "Amini, Levina"
+year = "2018"
+title = "On semidefinite relaxations for the block model"
+url = "https://doi.org/10.1214/17-AOS1545"
+kind = "theory+algorithm"
+root = "Amini2018"
+status = "todo"
+
+[[paper]]
 id = "abbe2020"
 family = 8
-order = 9
+order = 22
 authors = "Abbe, Fan, Wang, Zhong"
 year = "2020"
 title = "Entrywise eigenvector analysis of random matrices with low expected rank"
@@ -574,9 +1388,21 @@ root = "Abbe2020"
 status = "todo"
 
 [[paper]]
+id = "su2020"
+family = 8
+order = 23
+authors = "Su, Wang, Zhang"
+year = "2020"
+title = "Strong Consistency of Spectral Clustering for Stochastic Block Models"
+url = "https://doi.org/10.1109/TIT.2019.2934157"
+kind = "theory"
+root = "Su2020"
+status = "todo"
+
+[[paper]]
 id = "abbe2022"
 family = 8
-order = 10
+order = 24
 authors = "Abbe, Fan, Wang"
 year = "2022"
 title = "An ℓp theory of PCA and spectral clustering"
@@ -585,10 +1411,51 @@ kind = "theory+algorithm"
 root = "Abbe2022"
 status = "todo"
 
+# ---------------------------------------------------------------------------------------------
+# 9. Hierarchical community recovery
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "dasgupta2016"
+family = 9
+order = 1
+authors = "Dasgupta"
+year = "2016"
+title = "A cost function for similarity-based hierarchical clustering"
+url = "https://doi.org/10.1145/2897518.2897527"
+kind = "theory"
+root = "Dasgupta2016"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "lyzinski2017"
+family = 9
+order = 2
+authors = "Lyzinski, Tang, Athreya, Park, Priebe"
+year = "2017"
+title = "Community Detection and Classification in Hierarchical Stochastic Blockmodels"
+url = "https://doi.org/10.1109/TNSE.2016.2634322"
+kind = "theory+method"
+root = "Lyzinski2017"
+status = "todo"
+
+[[paper]]
+id = "cohen-addad2019"
+family = 9
+order = 3
+authors = "Cohen-Addad, Kanade, Mallmann-Trenn, Mathieu"
+year = "2019"
+title = "Hierarchical Clustering: Objective Functions and Algorithms"
+url = "https://doi.org/10.1145/3321386"
+kind = "theory+algorithm"
+root = "CohenAddad2019"
+status = "todo"
+
 [[paper]]
 id = "lei2020"
 family = 9
-order = 1
+order = 4
 authors = "Lei, Li, Lou"
 year = "2020"
 title = "Consistency of Spectral Clustering on Hierarchical Stochastic Block Models"
@@ -599,13 +1466,127 @@ status = "todo"
 note = "A preprint, on arXiv only (2004.14531)."
 
 [[paper]]
+id = "li2022"
+family = 9
+order = 5
+authors = "Li et al."
+year = "2022"
+title = "Hierarchical Community Detection by Recursive Partitioning"
+url = "https://doi.org/10.1080/01621459.2020.1833888"
+kind = "theory+method"
+root = "Li2022"
+status = "todo"
+
+[[paper]]
 id = "dreveton2026"
 family = 9
-order = 2
+order = 6
 authors = "Dreveton, Kuroda, Grossglauser, Thiran"
 year = "2026"
 title = "When Does Bottom-Up Beat Top-Down in Hierarchical Community Detection?"
 url = "https://doi.org/10.1080/01621459.2025.2569711"
 kind = "theory+algorithm"
 root = "Dreveton2026"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 10. Exponential random graphs and latent spaces
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "hoff2002"
+family = 10
+order = 1
+authors = "Hoff, Raftery, Handcock"
+year = "2002"
+title = "Latent Space Approaches to Social Network Analysis"
+url = "https://doi.org/10.1198/016214502388618906"
+kind = "method"
+root = "Hoff2002"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "park2004"
+family = 10
+order = 2
+authors = "Park, Newman"
+year = "2004"
+title = "Statistical mechanics of networks"
+url = "https://doi.org/10.1103/PhysRevE.70.066117"
+kind = "theory"
+root = "Park2004"
+status = "todo"
+
+[[paper]]
+id = "handcock2007"
+family = 10
+order = 3
+authors = "Handcock, Raftery, Tantrum"
+year = "2007"
+title = "Model-Based Clustering for Social Networks"
+url = "https://doi.org/10.1111/j.1467-985X.2007.00471.x"
+kind = "method"
+root = "Handcock2007"
+status = "todo"
+
+[[paper]]
+id = "bhamidi2011"
+family = 10
+order = 4
+authors = "Bhamidi, Bresler, Sly"
+year = "2011"
+title = "Mixing time of exponential random graphs"
+url = "https://doi.org/10.1214/10-AAP740"
+kind = "theory"
+root = "Bhamidi2011"
+status = "todo"
+
+[[paper]]
+id = "chatterjee2011-degrees"
+family = 10
+order = 5
+authors = "Chatterjee, Diaconis, Sly"
+year = "2011"
+title = "Random graphs with a given degree sequence"
+url = "https://doi.org/10.1214/10-AAP728"
+kind = "theory"
+root = "Chatterjee2011Degrees"
+status = "todo"
+
+[[paper]]
+id = "chatterjee2013"
+family = 10
+order = 6
+authors = "Chatterjee, Diaconis"
+year = "2013"
+title = "Estimating and understanding exponential random graph models"
+url = "https://doi.org/10.1214/13-AOS1155"
+kind = "theory"
+root = "Chatterjee2013"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "rinaldo2013"
+family = 10
+order = 7
+authors = "Rinaldo, Petrović, Fienberg"
+year = "2013"
+title = "Maximum likelihood estimation in the β-model"
+url = "https://doi.org/10.1214/12-AOS1078"
+kind = "theory"
+root = "Rinaldo2013"
+status = "todo"
+
+[[paper]]
+id = "shalizi2013"
+family = 10
+order = 8
+authors = "Shalizi, Rinaldo"
+year = "2013"
+title = "Consistency under sampling of exponential random graph models"
+url = "https://doi.org/10.1214/12-AOS1044"
+kind = "theory"
+root = "Shalizi2013"
 status = "todo"
