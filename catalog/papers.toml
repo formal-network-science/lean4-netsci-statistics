@@ -260,10 +260,10 @@ title = "Monte Carlo sampling methods using Markov chains and their applications
 url = "https://doi.org/10.1093/biomet/57.1.97"
 kind = "theory+method"
 root = "Hastings1970"
-status = "partial"
-covered_by = [
-  { repo = "lean4-zhang2020", what = "the Metropolis–Hastings chain on a finite state space: detailed balance, stationarity, and convergence for an irreducible aperiodic proposal that proposes the reverse of each move (External.Hastings1970)" },
-]
+status = "formalized"
+repo = "vltanh/lean4-hastings1970"
+commit = "fe24872c2583cf8f3f37b91ee2e68152e197e84d"
+note = "Biometrika 57 (1970), no. 1, pp. 97-109. The paper is about Monte Carlo sampling in general, so its formalization is outside the collection, on the package lean4-markov-chains. It proves the claims that have a precise statement, those that are false as printed in corrected form. lean4-zhang2020 has the Metropolis–Hastings chain on a finite state space as well (External.Hastings1970): detailed balance, stationarity, and convergence for an irreducible aperiodic proposal that proposes the reverse of each move."
 
 [[paper]]
 id = "rissanen1978"
