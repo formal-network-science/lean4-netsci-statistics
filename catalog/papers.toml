@@ -24,8 +24,8 @@
 #   paper       optional: the paper's name, when it is not the root (CONVENTIONS, Section 2)
 #   status      "todo", "partial" (some results are formalized elsewhere: see covered_by),
 #               "in-progress" (its repository exists), or "formalized"
-#   repo        only when the repository is not named lean4-<id>, as for papers on one topic that
-#               share a repository (CONVENTIONS, Section 3)
+#   repo        only when the repository is not named lean4-<id>; one outside the collection is
+#               named with its owner, "<owner>/<name>" (CONVENTIONS, Section 2)
 #   commit      for a formalized paper: the commit that other repositories require
 #   uses        other hubs whose library its formalization requires, besides this one
 #   builds_on   ids of papers, of any hub's catalog, whose results its proofs use. Only what is known
@@ -245,11 +245,10 @@ title = "A mathematical theory of communication"
 url = "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x"
 kind = "theory"
 root = "Shannon1948"
-status = "partial"
-covered_by = [
-  { repo = "vltanh/lean4-shannon1948", what = "every numbered theorem, the examples and the appendices, in a repository outside the collection, on the packages lean4-markov-chains and lean4-information-theory" },
-]
-note = "Bell System Technical Journal 27, in two installments: July 1948 (no. 3, pp. 379-423, Parts I and II) and October 1948 (no. 4, pp. 623-656, Parts III to V, doi 10.1002/j.1538-7305.1948.tb00917.x). The paper is about communication in general, so its formalization is outside the collection: https://github.com/vltanh/lean4-shannon1948."
+status = "formalized"
+repo = "vltanh/lean4-shannon1948"
+commit = "a6cf548ed232f488d0420109eb399043f80890fe"
+note = "Bell System Technical Journal 27, in two installments: July 1948 (no. 3, pp. 379-423, Parts I and II) and October 1948 (no. 4, pp. 623-656, Parts III to V, doi 10.1002/j.1538-7305.1948.tb00917.x). The paper is about communication in general, so its formalization is outside the collection, on the packages lean4-markov-chains and lean4-information-theory. It states every numbered theorem, those that are false as printed in corrected form."
 
 [[paper]]
 id = "hastings1970"
