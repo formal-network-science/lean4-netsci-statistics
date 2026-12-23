@@ -4,8 +4,8 @@
 
 Lean 4 formalizations of papers on the statistics of networks: the identifiability of network
 models, detectability thresholds, the consistency of estimators, the number of communities, Bayesian
-consistency and posterior sampling, exact recovery and minimax rates, and exponential random graphs
-and latent spaces.
+consistency and posterior sampling, exact recovery and minimax rates, exponential random graphs and
+latent spaces, and the matching of correlated networks.
 
 This repository is a hub of theory in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library [`NetSciStatistics`](NetSciStatistics), for what two or more of its
@@ -25,16 +25,17 @@ its results are proved by the paper's own arguments, and an audit reports its er
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Identifiability and estimation](#1-identifiability-and-estimation) | 11 | 0 | 0 | 0 | 11 |
-| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 24 | 0 | 0 | 0 | 24 |
-| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 6 | 0 | 0 | 0 | 6 |
-| [4. Consistency and growing numbers of blocks](#4-consistency-and-growing-numbers-of-blocks) | 20 | 0 | 0 | 1 | 19 |
-| [5. Estimating the number of communities](#5-estimating-the-number-of-communities) | 10 | 0 | 0 | 0 | 10 |
+| [1. Identifiability and estimation](#1-identifiability-and-estimation) | 14 | 0 | 0 | 0 | 14 |
+| [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 63 | 0 | 0 | 0 | 63 |
+| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 13 | 0 | 0 | 0 | 13 |
+| [4. Consistency and growing numbers of blocks](#4-consistency-and-growing-numbers-of-blocks) | 33 | 0 | 0 | 1 | 32 |
+| [5. Estimating the number of communities](#5-estimating-the-number-of-communities) | 13 | 0 | 0 | 0 | 13 |
 | [6. Bayesian consistency and posterior sampling](#6-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 28 | 1 | 0 | 3 | 24 |
+| [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 44 | 1 | 0 | 3 | 40 |
 | [8. Hierarchical community recovery](#8-hierarchical-community-recovery) | 7 | 0 | 0 | 0 | 7 |
-| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **120** | **1** | **0** | **4** | **115** |
+| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 21 | 0 | 0 | 0 | 21 |
+| [10. Matching correlated networks](#10-matching-correlated-networks) | 20 | 0 | 0 | 0 | 20 |
+| **All** | **232** | **1** | **0** | **4** | **227** |
 
 <!-- END catalog:summary -->
 
@@ -63,34 +64,76 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Gao, Lu, Zhou (2015), [Rate-optimal graphon estimation](https://doi.org/10.1214/15-AOS1354)
 - [ ] Chatterjee (2015), [Matrix estimation by Universal Singular Value Thresholding](https://doi.org/10.1214/14-AOS1272)
 - [ ] Klopp, Tsybakov, Verzelen (2017), [Oracle inequalities for network models and sparse graphon estimation](https://doi.org/10.1214/16-AOS1454)
+- [ ] Balasubramanian (2021), [Nonparametric Modeling of Higher-Order Interactions via Hypergraphons](https://www.jmlr.org/papers/v22/19-941.html)
 - [ ] Abbe, Li, Sly (2023), [Learning sparse graphons and the generalized Kesten–Stigum threshold](https://doi.org/10.1214/23-AOS2262)
+- [ ] Gunderson, Bravo-Hermsdorff, Orbanz (2023), [The Graph Pencil Method: Mapping Subgraph Densities to Stochastic Block Models](https://papers.nips.cc/paper_files/paper/2023/hash/fb9f53edbfd80b3a543f7963b63363ff-Abstract-Conference.html)
+- [ ] Luo, Gao (2024), [Computational lower bounds for graphon estimation via low-degree polynomials](https://doi.org/10.1214/24-aos2437)
 
 ### 2. Detectability and weak recovery
 
 - [ ] ★ Evans, Kenyon, Peres, Schulman (2000), [Broadcasting on trees and the Ising model](https://doi.org/10.1214/aoap/1019487349)
+- [ ] Mossel, Peres (2003), [Information flow on trees](https://doi.org/10.1214/aoap/1060202828)
 - [ ] Mossel (2004), [Survey: Information flow on trees](https://arxiv.org/abs/math/0406446)
+- [ ] Janson, Mossel (2004), [Robust reconstruction on trees is determined by the second eigenvalue](https://doi.org/10.1214/009117904000000153)
+- [ ] Mézard, Montanari (2006), [Reconstruction on Trees and Spin Glass Transition](https://doi.org/10.1007/s10955-006-9162-3)
+- [ ] Zdeborová, Krząkała (2007), [Phase transitions in the coloring of random graphs](https://doi.org/10.1103/PhysRevE.76.031131)
 - [ ] Reichardt, Leone (2008), [(Un)detectable Cluster Structure in Sparse Networks](https://doi.org/10.1103/PhysRevLett.101.078701)
+- [ ] Achlioptas, Coja-Oghlan (2008), [Algorithmic barriers from phase transitions](https://doi.org/10.1109/focs.2008.11)
+- [ ] Semerjian (2008), [On the freezing of variables in random constraint satisfaction problems](https://doi.org/10.1007/s10955-007-9417-7)
+- [ ] Krzakala, Zdeborová (2009), [Hiding Quiet Solutions in Random Constraint Satisfaction Problems](https://doi.org/10.1103/PhysRevLett.102.238701)
 - [ ] Coja-Oghlan (2010), [Graph Partitioning via Adaptive Spectral Techniques](https://doi.org/10.1017/S0963548309990514)
+- [ ] Mossel, Sly (2010), [Gibbs rapidly samples colorings of G(n, d/n)](https://doi.org/10.1007/s00440-009-0222-x)
 - [ ] Sly (2011), [Reconstruction for the Potts model](https://doi.org/10.1214/10-AOP584)
+- [ ] Montanari, Restrepo, Tetali (2011), [Reconstruction and clustering in random constraint satisfaction problems](https://doi.org/10.1137/090755862)
 - [ ] Nadakuditi, Newman (2012), [Graph Spectra and the Detectability of Community Structure in Networks](https://doi.org/10.1103/PhysRevLett.108.188701)
+- [ ] Bayati, Gamarnik, Tetali (2013), [Combinatorial approach to the interpolation method and scaling limits in sparse random graphs](https://doi.org/10.1214/12-aop816)
 - [ ] ★ Massoulié (2014), [Community detection thresholds and the weak Ramanujan property](https://doi.org/10.1145/2591796.2591857)
 - [ ] Arias-Castro, Verzelen (2014), [Community detection in dense random networks](https://doi.org/10.1214/14-AOS1208)
+- [ ] Zhang, Moore, Zdeborová (2014), [Phase transitions in semisupervised clustering of sparse networks](https://doi.org/10.1103/PhysRevE.90.052802)
 - [ ] ★ Mossel, Neeman, Sly (2015), [Reconstruction and estimation in the planted partition model](https://doi.org/10.1007/s00440-014-0576-6)
 - [ ] Chin, Rao, Vu (2015), [Stochastic Block Model and Community Detection in Sparse Graphs: A spectral algorithm with optimal rate of recovery](https://proceedings.mlr.press/v40/Chin15.html)
+- [ ] Abbe, Montanari (2015), [Conditional Random Fields, Planted Constraint Satisfaction, and Entropy Concentration](https://doi.org/10.4086/toc.2015.v011a017)
+- [ ] Saade, Lelarge, Krzakala, Zdeborová (2015), [Spectral detection in the censored block model](https://doi.org/10.1109/isit.2015.7282642)
 - [ ] Banks, Moore, Neeman, Netrapalli (2016), [Information-theoretic thresholds for community detection in sparse networks](https://proceedings.mlr.press/v49/banks16.html)
 - [ ] Ghasemian, Zhang, Clauset, Moore, Peel (2016), [Detectability Thresholds and Optimal Algorithms for Community Structure in Dynamic Networks](https://doi.org/10.1103/PhysRevX.6.031005)
 - [ ] Guédon, Vershynin (2016), [Community detection in sparse networks via Grothendieck’s inequality](https://doi.org/10.1007/s00440-015-0659-z)
 - [ ] Montanari, Sen (2016), [Semidefinite programs on sparse random graphs and their application to community detection](https://doi.org/10.1145/2897518.2897548)
 - [ ] Mossel, Neeman, Sly (2016), [Belief propagation, robust reconstruction and optimal recovery of block models](https://doi.org/10.1214/15-AAP1145)
 - [ ] Zdeborová, Krzakala (2016), [Statistical physics of inference: thresholds and algorithms](https://doi.org/10.1080/00018732.2016.1211393)
+- [ ] Bapst, Coja-Oghlan (2016), [Harnessing the Bethe free energy](https://doi.org/10.1002/rsa.20692)
+- [ ] Bapst, Coja-Oghlan, Hetterich, Raßmann, Vilenchik (2016), [The condensation phase transition in random graph coloring](https://doi.org/10.1007/s00220-015-2464-z)
+- [ ] Coja-Oghlan, Jaafari (2016), [On the Potts Antiferromagnet on Random Graphs](https://doi.org/10.37236/5975)
+- [ ] Mossel, Xu (2016), [Density evolution in the degree-correlated stochastic block model](https://proceedings.mlr.press/v49/mossel16.html)
 - [ ] Deshpande, Abbe, Montanari (2017), [Asymptotic mutual information for the balanced binary stochastic block model](https://doi.org/10.1093/imaiai/iaw017)
 - [ ] Hopkins, Steurer (2017), [Efficient Bayesian Estimation from Few Samples: Community Detection and Related Problems](https://doi.org/10.1109/FOCS.2017.42)
 - [ ] Moore (2017), [The Computer Science and Physics of Community Detection: Landscapes, Phase Transitions, and Hardness](https://arxiv.org/abs/1702.00467)
+- [ ] Bapst, Coja-Oghlan, Efthymiou (2017), [Planting colourings silently](https://doi.org/10.1017/s0963548316000390)
 - [ ] ★ Abbe (2018), [Community Detection and Stochastic Block Models: Recent Developments](https://www.jmlr.org/papers/v18/16-480.html)
 - [ ] ★ Mossel, Neeman, Sly (2018), [A Proof of the Block Model Threshold Conjecture](https://doi.org/10.1007/s00493-016-3238-8)
 - [ ] Abbe, Sandon (2018), [Proof of the Achievability Conjectures for the General Stochastic Block Model](https://doi.org/10.1002/cpa.21719)
 - [ ] Coja-Oghlan, Krzakala, Perkins, Zdeborová (2018), [Information-theoretic thresholds from the cavity method](https://doi.org/10.1016/j.aim.2018.05.029)
+- [ ] Coja-Oghlan, Perkins (2018), [Belief propagation on replica symmetric random factor graph models](https://doi.org/10.4171/aihpd/53)
+- [ ] Deshpande, Sen, Montanari, Mossel (2018), [Contextual Stochastic Block Models](https://papers.nips.cc/paper_files/paper/2018/hash/08fc80de8121419136e443a70489c123-Abstract.html)
+- [ ] Gulikers, Lelarge, Massoulié (2018), [An impossibility result for reconstruction in the degree-corrected stochastic block model](https://doi.org/10.1214/18-aap1381)
 - [ ] Lelarge, Miolane (2019), [Fundamental limits of symmetric low-rank matrix estimation](https://doi.org/10.1007/s00440-018-0845-x)
+- [ ] Brennan, Bresler (2020), [Reducibility and Statistical-Computational Gaps from Secret Leakage](https://proceedings.mlr.press/v125/brennan20a.html)
+- [ ] Abbe, Cornacchia, Gu, Polyanskiy (2021), [Stochastic block model entropy and broadcasting on trees with survey](https://proceedings.mlr.press/v134/abbe21a.html)
+- [ ] Coja-Oghlan, Loick, Mezei, Sorkin (2022), [The Ising antiferromagnet and max cut on random regular graphs](https://doi.org/10.1137/20m137999x)
+- [ ] Liu, Moitra (2022), [Minimax Rates for Robust Community Detection](https://doi.org/10.1109/focs54457.2022.00083)
+- [ ] Zhang, Suter, Truong, Gilani (2022), [Sparse Hypergraph Community Detection Thresholds in Stochastic Block Model](https://papers.nips.cc/paper_files/paper/2022/hash/dbdea7859f1d2fc10f2c9e79b8f5ae54-Abstract-Conference.html)
+- [ ] Ding, d'Orsi, Hua, Steurer (2023), [Reaching Kesten-Stigum Threshold in the Stochastic Block Model under Node Corruptions](https://proceedings.mlr.press/v195/hua23a.html)
+- [ ] Gu, Polyanskiy (2023), [Uniqueness of BP fixed point for the Potts model and applications to community detection](https://proceedings.mlr.press/v195/gu23a.html)
+- [ ] Gu, Polyanskiy (2023), [Non-linear Log-Sobolev Inequalities for the Potts Semigroup and Applications to Reconstruction Problems](https://doi.org/10.1007/s00220-023-04851-1)
+- [ ] Mossel, Sly, Sohn (2023), [Exact Phase Transitions for Stochastic Block Models and Reconstruction on Trees](https://doi.org/10.1145/3564246.3585155)
+- [ ] Dominguez, Mourrat (2024), [Mutual information for the sparse stochastic block model](https://doi.org/10.1214/23-aop1665)
+- [ ] Mohanty, Raghavendra, Wu (2024), [Robust Recovery for Stochastic Block Models, Simplified and Generalized](https://doi.org/10.1145/3618260.3649761)
+- [ ] Peel, Schaub (2024), [Detectability of hierarchical communities in networks](https://doi.org/10.1103/PhysRevE.110.034306)
+- [ ] Sheng, Strohmer (2024), [Semi-Supervised Clustering of Sparse Graphs: Crossing the Information-Theoretic Threshold](https://doi.org/10.4208/jml.230624)
+- [ ] Chin, Mossel, Sohn, Wein (2025), [Stochastic block models with many communities and the Kesten-Stigum bound](https://proceedings.mlr.press/v291/chin25a.html)
+- [ ] Sohn, Wein (2025), [Sharp Phase Transitions in Estimation with Low-Degree Polynomials](https://doi.org/10.1145/3717823.3718294)
+- [ ] Stephan, Zhu (2025), [Community detection with the Bethe-Hessian](https://proceedings.mlr.press/v291/stephan25a.html)
+- [ ] Yang, Lin, Sen (2025), [Fundamental limits of community detection from multi-view data: Multi-layer, dynamic and partially labeled block models](https://doi.org/10.1214/25-aos2562)
+- [ ] Dominguez, Mourrat (2026), [Critical point representation of the mutual information in the sparse stochastic block model](https://doi.org/10.1214/26-aap2320)
 
 ### 3. Model comparison and statistical diagnostics
 
@@ -98,8 +141,15 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Clauset, Shalizi, Newman (2009), [Power-Law Distributions in Empirical Data](https://doi.org/10.1137/070710111)
 - [ ] Goldenberg, Zheng, Fienberg, Airoldi (2010), [A Survey of Statistical Network Models](https://doi.org/10.1561/2200000005)
 - [ ] Yan et al. (2014), [Model selection for degree-corrected block models](https://doi.org/10.1088/1742-5468/2014/05/P05007)
+- [ ] Tang, Athreya, Sussman, Lyzinski, Park, Priebe (2017), [A Semiparametric Two-Sample Hypothesis Testing Problem for Random Graphs](https://doi.org/10.1080/10618600.2016.1193505)
 - [ ] Vallès-Català, Peixoto, Sales-Pardo, Guimerà (2018), [Consistencies and inconsistencies between model selection and link prediction in networks](https://doi.org/10.1103/PhysRevE.97.062316)
 - [ ] Broido, Clauset (2019), [Scale-free networks are rare](https://doi.org/10.1038/s41467-019-08746-5)
+- [ ] Ma, Barnett (2021), [The asymptotic distribution of modularity in weighted signed networks](https://doi.org/10.1093/biomet/asaa059)
+- [ ] Yuan, Liu, Feng, Shang (2022), [Testing community structure for hypergraphs](https://doi.org/10.1214/21-aos2099)
+- [ ] Zhang, Xia (2022), [Edgeworth expansions for network moments](https://doi.org/10.1214/21-aos2125)
+- [ ] Davison, Morgan, Ward (2024), [Community Detection Guarantees using Embeddings Learned by Node2Vec](https://papers.nips.cc/paper_files/paper/2024/hash/015a8c69bedcb0a7b2ed2e1678f34399-Abstract-Conference.html)
+- [ ] Maugis (2024), [Central limit theorems for local network statistics](https://doi.org/10.1093/biomet/asad080)
+- [ ] Lovekar, Sengupta, Paul (2025), [Testing for the network small-world property](https://doi.org/10.1214/25-ejs2364)
 
 ### 4. Consistency and growing numbers of blocks
 
@@ -112,17 +162,30 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Celisse, Daudin, Pierre (2012), [Consistency of maximum-likelihood and variational estimators in the stochastic block model](https://doi.org/10.1214/12-EJS729)
 - [ ] Chaudhuri, Chung, Tsiatas (2012), [Spectral Clustering of Graphs with General Degrees in the Extended Planted Partition Model](https://proceedings.mlr.press/v23/chaudhuri12.html)
 - [ ] Sussman, Tang, Fishkind, Priebe (2012), [A Consistent Adjacency Spectral Embedding for Stochastic Blockmodel Graphs](https://doi.org/10.1080/01621459.2012.699795)
+- [ ] Channarond, Daudin, Robin (2012), [Classification and estimation in the Stochastic Blockmodel based on the empirical degrees](https://doi.org/10.1214/12-ejs753)
 - [ ] Amini, Chen, Bickel, Levina (2013), [Pseudo-likelihood methods for community detection in large sparse networks](https://doi.org/10.1214/13-AOS1138)
 - [ ] Bickel, Choi, Chang, Zhang (2013), [Asymptotic normality of maximum likelihood and its variational approximation for stochastic blockmodels](https://doi.org/10.1214/13-AOS1124)
 - [ ] Fishkind, Sussman, Tang, Vogelstein, Priebe (2013), [Consistent Adjacency-Spectral Partitioning for the Stochastic Block Model When the Model Parameters Are Unknown](https://doi.org/10.1137/120875600)
 - [ ] Qin, Rohe (2013), [Regularized Spectral Clustering under the Degree-Corrected Stochastic Blockmodel](https://arxiv.org/abs/1309.4111)
 - [ ] Rohe, Qin, Fan (2014), [The Highest Dimensional Stochastic Blockmodel with a Regularized Estimator](https://doi.org/10.5705/ss.2013.066)
+- [ ] Lyzinski, Sussman, Tang, Athreya, Priebe (2014), [Perfect clustering for stochastic blockmodel graphs via adjacency spectral embedding](https://doi.org/10.1214/14-ejs978)
 - [ ] Cai, Li (2015), [Robust and computationally feasible community detection in the presence of arbitrary outlier nodes](https://doi.org/10.1214/14-AOS1290)
 - [ ] Jin (2015), [Fast community detection by SCORE](https://doi.org/10.1214/14-AOS1265)
 - [ ] ★ Lei, Rinaldo (2015), [Consistency of spectral clustering in stochastic block models](https://doi.org/10.1214/14-AOS1274)
 - [ ] Joseph, Yu (2016), [Impact of regularization on spectral clustering](https://doi.org/10.1214/16-AOS1447)
 - [ ] Athreya et al. (2018), [Statistical Inference on Random Dot Product Graphs: a Survey](https://www.jmlr.org/papers/v18/17-448.html)
 - [ ] Zhang, Zhou (2020), [Theoretical and computational guarantees of mean field variational inference for community detection](https://doi.org/10.1214/19-AOS1898)
+- [ ] Wang, Liang, Ji (2020), [Spectral Algorithms for Community Detection in Directed Networks](https://www.jmlr.org/papers/v21/18-581.html)
+- [ ] Barot, Bhamidi, Dhara (2021), [Community detection using low-dimensional network embedding algorithms](https://arxiv.org/abs/2111.05267)
+- [ ] Dall'Amico, Couillet, Tremblay (2021), [A unified framework for spectral clustering in sparse graphs](https://www.jmlr.org/papers/v22/20-261.html)
+- [ ] Deng, Ling, Strohmer (2021), [Strong Consistency, Graph Laplacians, and the Stochastic Block Model](https://www.jmlr.org/papers/v22/20-391.html)
+- [ ] Gaucher, Klopp (2021), [Optimality of variational inference for stochastic block model with missing links](https://papers.nips.cc/paper_files/paper/2021/hash/a5e308070bd6dd3cc56283f2313522de-Abstract.html)
+- [ ] Jing, Li, Lyu, Xia (2021), [Community Detection on Mixture Multi-layer Networks via Regularized Tensor Decomposition](https://doi.org/10.1214/21-aos2079)
+- [ ] Chen, Liu, Ma (2022), [Global and individualized community detection in inhomogeneous multilayer networks](https://doi.org/10.1214/22-aos2202)
+- [ ] Keriven, Vaiter (2022), [Sparse and Smooth: improved guarantees for Spectral Clustering in the Dynamic Stochastic Block Model](https://doi.org/10.1214/22-ejs1986)
+- [ ] Lei, Lin (2023), [Bias-Adjusted Spectral Clustering in Multi-Layer Stochastic Block Models](https://doi.org/10.1080/01621459.2022.2054817)
+- [ ] Lu, Sen (2023), [Contextual Stochastic Block Model: Sharp Thresholds and Contiguity](https://www.jmlr.org/papers/v24/20-1419.html)
+- [ ] Zhang, Tang (2024), [A Theoretical Analysis of DeepWalk and Node2vec for Exact Recovery of Community Structures in Stochastic Blockmodels](https://doi.org/10.1109/tpami.2023.3327631)
 
 ### 5. Estimating the number of communities
 
@@ -133,9 +196,12 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Chen, Lei (2018), [Network Cross-Validation for Determining the Number of Communities in Network Data](https://doi.org/10.1080/01621459.2016.1246365)
 - [ ] Hu, Qin, Yan, Zhao (2020), [Corrected Bayesian Information Criterion for Stochastic Block Models](https://doi.org/10.1080/01621459.2019.1637744)
 - [ ] Li, Levina, Zhu (2020), [Network cross-validation by edge sampling](https://doi.org/10.1093/biomet/asaa006)
+- [ ] Cerqueira, Leonardi (2020), [Estimation of the Number of Communities in the Stochastic Block Model](https://doi.org/10.1109/tit.2020.3016331)
 - [ ] Ma, Su, Zhang (2021), [Determining the Number of Communities in Degree-corrected Stochastic Block Models](https://www.jmlr.org/papers/v22/20-037.html)
 - [ ] Norros, Reittu, Bazsó (2022), [On model selection for dense stochastic block models](https://doi.org/10.1017/apr.2021.29)
 - [ ] Jin, Ke, Luo, Wang (2023), [Optimal Estimation of the Number of Network Communities](https://doi.org/10.1080/01621459.2022.2035736)
+- [ ] Zhang, Amini (2023), [Adjusted chi-square test for degree-corrected block models](https://doi.org/10.1214/23-aos2329)
+- [ ] Cerqueira, Gallo, Leonardi, Vera (2024), [Consistent Model Selection for the Degree Corrected Stochastic Blockmodel](https://doi.org/10.30757/alea.v21-11)
 
 ### 6. Bayesian consistency and posterior sampling
 
@@ -149,16 +215,20 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Boppana (1987), [Eigenvalues and graph bisection: An average-case analysis](https://doi.org/10.1109/SFCS.1987.22)
 - [ ] Bui, Chaudhuri, Leighton, Sipser (1987), [Graph bisection algorithms with good average case behavior](https://doi.org/10.1007/BF02579448)
 - [ ] Dyer, Frieze (1989), [The solution of some random NP-hard problems in polynomial expected time](https://doi.org/10.1016/0196-6774(89)90001-1)
+- [ ] Blum, Spencer (1995), [Coloring Random and Semi-Random k-Colorable Graphs](https://doi.org/10.1006/jagm.1995.1034)
 - [ ] Alon, Krivelevich, Sudakov (1998), [Finding a large hidden clique in a random graph](https://doi.org/10.1002/(sici)1098-2418(199810/12)13:3/4<457::aid-rsa14>3.0.co;2-w)
 - [ ] Jerrum, Sorkin (1998), [The Metropolis algorithm for graph bisection](https://doi.org/10.1016/S0166-218X(97)00133-9)
 - [ ] ★ Condon, Karp (2001), [Algorithms for graph partitioning on the planted partition model](https://doi.org/10.1002/1098-2418(200103)18:2<116::aid-rsa1001>3.0.co;2-2)
 - [ ] ★ McSherry (2001), [Spectral partitioning of random graphs](https://doi.org/10.1109/SFCS.2001.959929)
 - [ ] Feige, Kilian (2001), [Heuristics for Semirandom Graph Problems](https://doi.org/10.1006/jcss.2001.1773)
+- [ ] Coja-Oghlan, Lanka (2010), [Finding Planted Partitions in Random Graphs with General Degree Distributions](https://doi.org/10.1137/070699354)
 - [ ] Abbe, Bandeira, Bracher, Singer (2014), [Decoding Binary Node Labels from Censored Edge Measurements: Phase Transition and Efficient Recovery](https://doi.org/10.1109/TNSE.2014.2368716)
 - [ ] Chen, Sanghavi, Xu (2014), [Improved Graph Clustering](https://doi.org/10.1109/TIT.2014.2346205)
+- [ ] Ames, Vavasis (2014), [Convex optimization for the planted k-disjoint-clique problem](https://doi.org/10.1007/s10107-013-0733-1)
 - [ ] ★ Abbe, Sandon (2015), [Community detection in general stochastic block models: fundamental limits and efficient algorithms for recovery](https://doi.org/10.1109/FOCS.2015.47)
 - [ ] Abbe, Sandon (2015), [Recovering communities in the general stochastic block model without knowing the parameters](https://arxiv.org/abs/1506.03729)
 - [ ] Hajek, Wu, Xu (2015), [Computational Lower Bounds for Community Detection on Random Graphs](https://proceedings.mlr.press/v40/Hajek15.html)
+- [ ] Jog, Loh (2015), [Information-theoretic bounds for exact recovery in weighted stochastic block models using the Rényi divergence](https://arxiv.org/abs/1509.06418)
 - [x] ★ Abbe, Bandeira, Hall (2016), [Exact Recovery in the Stochastic Block Model](https://doi.org/10.1109/TIT.2015.2490670): [lean4-abbe2016](https://github.com/formal-network-science/lean4-abbe2016)
 - [ ] ★ Zhang, Zhou (2016), [Minimax Rates of Community Detection in Stochastic Block Models](https://doi.org/10.1214/15-AOS1428)
 - [ ] Hajek, Wu, Xu (2016), [Achieving Exact Cluster Recovery Threshold via Semidefinite Programming](https://doi.org/10.1109/TIT.2016.2546280), partly covered by lean4-abbe2016
@@ -173,7 +243,19 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Amini, Levina (2018), [On semidefinite relaxations for the block model](https://doi.org/10.1214/17-AOS1545)
 - [ ] Abbe, Fan, Wang, Zhong (2020), [Entrywise eigenvector analysis of random matrices with low expected rank](https://doi.org/10.1214/19-AOS1854)
 - [ ] Su, Wang, Zhang (2020), [Strong Consistency of Spectral Clustering for Stochastic Block Models](https://doi.org/10.1109/TIT.2019.2934157)
+- [ ] Cohen-Addad, Kosowski, Mallmann-Trenn, Saulpic (2020), [On the Power of Louvain in the Stochastic Block Model](https://papers.nips.cc/paper_files/paper/2020/hash/29a6aa8af3c942a277478a90aa4cae21-Abstract.html)
+- [ ] Wang, Liu, Zhou, So (2021), [Optimal Non-Convex Exact Recovery in Stochastic Block Model via Projected Power Method](https://proceedings.mlr.press/v139/wang21o.html)
 - [ ] Abbe, Fan, Wang (2022), [An ℓp theory of PCA and spectral clustering](https://doi.org/10.1214/22-AOS2196)
+- [ ] Dhara, Gaudio, Mossel, Sandon (2022), [Spectral recovery of binary censored block models](https://doi.org/10.1137/1.9781611977073.134)
+- [ ] Del Pia, Khajavirad, Kunisky (2023), [Linear Programming and Community Detection](https://doi.org/10.1287/moor.2022.1282)
+- [ ] Galhotra, Mazumdar, Pal, Saha (2023), [Community Recovery in the Geometric Block Model](https://www.jmlr.org/papers/v24/22-0572.html)
+- [ ] Gaudio, Joshi (2023), [Community Detection in the Hypergraph SBM: Exact Recovery Given the Similarity Matrix](https://proceedings.mlr.press/v195/gaudio23a.html)
+- [ ] Mukherjee, Peng, Zhang (2023), [Recovering Unbalanced Communities in the Stochastic Block Model With Application to Clustering with a Faulty Oracle](https://papers.nips.cc/paper_files/paper/2023/hash/41623b137cd34807f56028aa9f6f84a7-Abstract-Conference.html)
+- [ ] Gaudio, Niu, Wei (2024), [Exact Community Recovery in the Geometric SBM](https://doi.org/10.1137/1.9781611977912.78)
+- [ ] Lei, Zhang, Zhu (2024), [Computational and statistical thresholds in multi-layer stochastic block models](https://doi.org/10.1214/24-aos2441)
+- [ ] Mukherjee, Zhang (2024), [Detecting Hidden Communities by Power Iterations with Connections to Vanilla Spectral Algorithms](https://doi.org/10.1137/1.9781611977912.33)
+- [ ] Dumitriu, Wang, Zhu (2025), [Partial recovery and weak consistency in the non-uniform hypergraph stochastic block model](https://doi.org/10.1017/s0963548324000166)
+- [ ] Hou, Soh, Varvitsiotis (2025), [The Lovász Theta Function for Recovering Planted Clique Covers and Graph Colorings](https://doi.org/10.1137/23m1609622)
 
 ### 8. Hierarchical community recovery
 
@@ -191,12 +273,46 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Frank, Strauss (1986), [Markov Graphs](https://doi.org/10.1080/01621459.1986.10478342)
 - [ ] ★ Hoff, Raftery, Handcock (2002), [Latent Space Approaches to Social Network Analysis](https://doi.org/10.1198/016214502388618906)
 - [ ] Park, Newman (2004), [Statistical mechanics of networks](https://doi.org/10.1103/PhysRevE.70.066117)
+- [ ] Park, Newman (2004), [Solution of the two-star model of a network](https://doi.org/10.1103/PhysRevE.70.066146)
+- [ ] Park, Newman (2005), [Solution for the properties of a clustered network](https://doi.org/10.1103/PhysRevE.72.026136)
+- [ ] Snijders, Pattison, Robins, Handcock (2006), [New Specifications for Exponential Random Graph Models](https://doi.org/10.1111/j.1467-9531.2006.00176.x)
 - [ ] Handcock, Raftery, Tantrum (2007), [Model-Based Clustering for Social Networks](https://doi.org/10.1111/j.1467-985X.2007.00471.x)
 - [ ] Bhamidi, Bresler, Sly (2011), [Mixing time of exponential random graphs](https://doi.org/10.1214/10-AAP740)
 - [ ] Chatterjee, Diaconis, Sly (2011), [Random graphs with a given degree sequence](https://doi.org/10.1214/10-AAP728)
 - [ ] ★ Chatterjee, Diaconis (2013), [Estimating and understanding exponential random graph models](https://doi.org/10.1214/13-AOS1155)
 - [ ] Rinaldo, Petrović, Fienberg (2013), [Maximum likelihood estimation in the β-model](https://doi.org/10.1214/12-AOS1078)
 - [ ] Shalizi, Rinaldo (2013), [Consistency under sampling of exponential random graph models](https://doi.org/10.1214/12-AOS1044)
+- [ ] Schweinberger, Krivitsky, Butts, Stewart (2020), [Exponential-Family Models of Random Graphs: Inference in Finite, Super and Infinite Population Scenarios](https://doi.org/10.1214/19-sts743)
+- [ ] Rubin-Delanchy, Cape, Tang, Priebe (2022), [A Statistical Interpretation of Spectral Embedding: The Generalised Random Dot Product Graph](https://doi.org/10.1111/rssb.12509)
+- [ ] Mukherjee, Xu (2023), [Statistics of the two star ERGM](https://doi.org/10.3150/21-bej1448)
+- [ ] Bianchi, Collet, Magnanini (2024), [Limit theorems for exponential random graphs](https://doi.org/10.1214/24-aap2084)
+- [ ] Cook, Dembo (2024), [Typical structure of sparse exponential random graph models](https://doi.org/10.1214/23-aap2025)
+- [ ] Xu, Mukherjee (2024), [Signal detection in degree corrected ERGMs](https://doi.org/10.3150/23-bej1651)
+- [ ] Fang, Liu, Shao, Zhao (2026), [Normal approximation for exponential random graphs](https://doi.org/10.1007/s00440-025-01397-2)
+- [ ] Stewart, Schweinberger (2026), [Pseudo-likelihood-based M-estimation of random graphs with dependent edges and parameter vectors of increasing dimension](https://doi.org/10.1214/25-aos2535)
+
+### 10. Matching correlated networks
+
+- [ ] ★ Pedarsani, Grossglauser (2011), [On the privacy of anonymized networks](https://doi.org/10.1145/2020408.2020596)
+- [ ] Yartseva, Grossglauser (2013), [On the performance of percolation graph matching](https://doi.org/10.1145/2512938.2512952)
+- [ ] Lyzinski, Fishkind, Priebe (2014), [Seeded graph matching for correlated Erdős-Rényi graphs](https://www.jmlr.org/papers/v15/lyzinski14a.html)
+- [ ] Cullina, Kiyavash (2016), [Improved Achievability and Converse Bounds for Erdos-Renyi Graph Matching](https://doi.org/10.1145/2896377.2901460)
+- [ ] Cullina, Kiyavash (2017), [Exact alignment recovery for correlated Erdős-Rényi graphs](https://arxiv.org/abs/1711.06783)
+- [ ] Barak, Chou, Lei, Schramm, Sheng (2019), [(Nearly) Efficient Algorithms for the Graph Matching Problem on Correlated Random Graphs](https://papers.nips.cc/paper_files/paper/2019/hash/aba22f748b1a6dff75bda4fd1ee9fe07-Abstract.html)
+- [ ] Cullina, Kiyavash, Mittal, Poor (2019), [Partial Recovery of Erdős-Rényi Graph Alignment via k-Core Alignment](https://doi.org/10.1145/3366702)
+- [ ] Dai, Cullina, Kiyavash, Grossglauser (2019), [Analysis of a Canonical Labeling Algorithm for the Alignment of Correlated Erdős-Rényi Graphs](https://doi.org/10.1145/3341617.3326151)
+- [ ] Ding, Ma, Wu, Xu (2021), [Efficient random graph matching via degree profiles](https://doi.org/10.1007/s00440-020-00997-4)
+- [ ] Mao, Rudelson, Tikhomirov (2021), [Random Graph Matching with Improved Noise Robustness](https://proceedings.mlr.press/v134/mao21a.html)
+- [ ] Rácz, Sridhar (2021), [Correlated Stochastic Block Models: Exact Graph Matching with Applications to Recovering Communities](https://papers.nips.cc/paper_files/paper/2021/hash/baf4f1a5938b8d520b328c13b51ccf11-Abstract.html)
+- [ ] Ganassali (2022), [Sharp threshold for alignment of graph databases with Gaussian weights](https://proceedings.mlr.press/v145/ganassali22a.html)
+- [ ] Gaudio, Rácz, Sridhar (2022), [Exact Community Recovery in Correlated Stochastic Block Models](https://proceedings.mlr.press/v178/gaudio22a.html)
+- [ ] ★ Wu, Xu, Yu (2022), [Settling the Sharp Reconstruction Thresholds of Random Graph Matching](https://doi.org/10.1109/tit.2022.3169005)
+- [ ] Ding, Du (2023), [Matching recovery threshold for correlated random graphs](https://doi.org/10.1214/23-aos2305)
+- [ ] Fan, Mao, Wu, Xu (2023), [Spectral Graph Matching and Regularized Quadratic Relaxations I: Algorithm and Gaussian Analysis](https://doi.org/10.1007/s10208-022-09570-y)
+- [ ] Fan, Mao, Wu, Xu (2023), [Spectral Graph Matching and Regularized Quadratic Relaxations II: Erdős-Rényi Graphs and Universality](https://doi.org/10.1007/s10208-022-09575-7)
+- [ ] Mao, Rudelson, Tikhomirov (2023), [Exact matching of random graphs with constant correlation](https://doi.org/10.1007/s00440-022-01184-3)
+- [ ] Wu, Xu, Yu (2023), [Testing correlation of unlabeled random graphs](https://doi.org/10.1214/22-aap1786)
+- [ ] Chen, Ding, Gong, Li (2026), [A computational transition for detecting correlated stochastic block models by low-degree polynomials](https://doi.org/10.1214/25-aos2565)
 
 <!-- END catalog:papers -->
 
