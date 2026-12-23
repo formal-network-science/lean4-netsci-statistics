@@ -27,15 +27,15 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Identifiability and estimation](#1-identifiability-and-estimation) | 14 | 0 | 0 | 0 | 14 |
 | [2. Detectability and weak recovery](#2-detectability-and-weak-recovery) | 63 | 0 | 0 | 0 | 63 |
-| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 13 | 0 | 0 | 0 | 13 |
+| [3. Model comparison and statistical diagnostics](#3-model-comparison-and-statistical-diagnostics) | 14 | 0 | 0 | 0 | 14 |
 | [4. Consistency and growing numbers of blocks](#4-consistency-and-growing-numbers-of-blocks) | 33 | 0 | 0 | 1 | 32 |
 | [5. Estimating the number of communities](#5-estimating-the-number-of-communities) | 13 | 0 | 0 | 0 | 13 |
 | [6. Bayesian consistency and posterior sampling](#6-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
-| [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 44 | 1 | 0 | 3 | 40 |
+| [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 45 | 1 | 0 | 3 | 41 |
 | [8. Hierarchical community recovery](#8-hierarchical-community-recovery) | 7 | 0 | 0 | 0 | 7 |
-| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 21 | 0 | 0 | 0 | 21 |
+| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 25 | 0 | 0 | 0 | 25 |
 | [10. Matching correlated networks](#10-matching-correlated-networks) | 20 | 0 | 0 | 0 | 20 |
-| **All** | **232** | **1** | **0** | **4** | **227** |
+| **All** | **238** | **1** | **0** | **4** | **233** |
 
 <!-- END catalog:summary -->
 
@@ -137,6 +137,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 3. Model comparison and statistical diagnostics
 
+- [ ] Stumpf, Wiuf, May (2005), [Subnets of scale-free networks are not scale-free: Sampling properties of networks](https://doi.org/10.1073/pnas.0501179102)
 - [ ] Hunter, Goodreau, Handcock (2008), [Goodness of Fit of Social Network Models](https://doi.org/10.1198/016214507000000446)
 - [ ] ★ Clauset, Shalizi, Newman (2009), [Power-Law Distributions in Empirical Data](https://doi.org/10.1137/070710111)
 - [ ] Goldenberg, Zheng, Fienberg, Airoldi (2010), [A Survey of Statistical Network Models](https://doi.org/10.1561/2200000005)
@@ -212,6 +213,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 7. Exact recovery and minimax error
 
+- [ ] Fu, Anderson (1986), [Application of statistical mechanics to NP-complete problems in combinatorial optimisation](https://doi.org/10.1088/0305-4470/19/9/033)
 - [ ] Boppana (1987), [Eigenvalues and graph bisection: An average-case analysis](https://doi.org/10.1109/SFCS.1987.22)
 - [ ] Bui, Chaudhuri, Leighton, Sipser (1987), [Graph bisection algorithms with good average case behavior](https://doi.org/10.1007/BF02579448)
 - [ ] Dyer, Frieze (1989), [The solution of some random NP-hard problems in polynomial expected time](https://doi.org/10.1016/0196-6774(89)90001-1)
@@ -270,13 +272,17 @@ The starred papers (★) are a shorter route through the field.
 ### 9. Exponential random graphs and latent spaces
 
 - [ ] ★ Holland, Leinhardt (1981), [An Exponential Family of Probability Distributions for Directed Graphs](https://doi.org/10.1080/01621459.1981.10477598)
+- [ ] Frank, Harary (1982), [Cluster Inference by using Transitivity Indices in Empirical Graphs](https://doi.org/10.1080/01621459.1982.10477895)
 - [ ] Frank, Strauss (1986), [Markov Graphs](https://doi.org/10.1080/01621459.1986.10478342)
+- [ ] Strauss (1986), [On a General Class of Models for Interaction](https://doi.org/10.1137/1028156)
+- [ ] Wasserman, Pattison (1996), [Logit Models and Logistic Regressions for Social Networks: I. An Introduction to Markov Graphs and p*](https://doi.org/10.1007/bf02294547)
 - [ ] ★ Hoff, Raftery, Handcock (2002), [Latent Space Approaches to Social Network Analysis](https://doi.org/10.1198/016214502388618906)
 - [ ] Park, Newman (2004), [Statistical mechanics of networks](https://doi.org/10.1103/PhysRevE.70.066117)
 - [ ] Park, Newman (2004), [Solution of the two-star model of a network](https://doi.org/10.1103/PhysRevE.70.066146)
 - [ ] Park, Newman (2005), [Solution for the properties of a clustered network](https://doi.org/10.1103/PhysRevE.72.026136)
 - [ ] Snijders, Pattison, Robins, Handcock (2006), [New Specifications for Exponential Random Graph Models](https://doi.org/10.1111/j.1467-9531.2006.00176.x)
 - [ ] Handcock, Raftery, Tantrum (2007), [Model-Based Clustering for Social Networks](https://doi.org/10.1111/j.1467-985X.2007.00471.x)
+- [ ] Young, Scheinerman (2007), [Random Dot Product Graph Models for Social Networks](https://doi.org/10.1007/978-3-540-77004-6_11)
 - [ ] Bhamidi, Bresler, Sly (2011), [Mixing time of exponential random graphs](https://doi.org/10.1214/10-AAP740)
 - [ ] Chatterjee, Diaconis, Sly (2011), [Random graphs with a given degree sequence](https://doi.org/10.1214/10-AAP728)
 - [ ] ★ Chatterjee, Diaconis (2013), [Estimating and understanding exponential random graph models](https://doi.org/10.1214/13-AOS1155)
@@ -296,7 +302,7 @@ The starred papers (★) are a shorter route through the field.
 - [ ] ★ Pedarsani, Grossglauser (2011), [On the privacy of anonymized networks](https://doi.org/10.1145/2020408.2020596)
 - [ ] Yartseva, Grossglauser (2013), [On the performance of percolation graph matching](https://doi.org/10.1145/2512938.2512952)
 - [ ] Lyzinski, Fishkind, Priebe (2014), [Seeded graph matching for correlated Erdős-Rényi graphs](https://www.jmlr.org/papers/v15/lyzinski14a.html)
-- [ ] Cullina, Kiyavash (2016), [Improved Achievability and Converse Bounds for Erdos-Renyi Graph Matching](https://doi.org/10.1145/2896377.2901460)
+- [ ] Cullina, Kiyavash (2016), [Improved Achievability and Converse Bounds for Erdős-Rényi Graph Matching](https://doi.org/10.1145/2896377.2901460)
 - [ ] Cullina, Kiyavash (2017), [Exact alignment recovery for correlated Erdős-Rényi graphs](https://arxiv.org/abs/1711.06783)
 - [ ] Barak, Chou, Lei, Schramm, Sheng (2019), [(Nearly) Efficient Algorithms for the Graph Matching Problem on Correlated Random Graphs](https://papers.nips.cc/paper_files/paper/2019/hash/aba22f748b1a6dff75bda4fd1ee9fe07-Abstract.html)
 - [ ] Cullina, Kiyavash, Mittal, Poor (2019), [Partial Recovery of Erdős-Rényi Graph Alignment via k-Core Alignment](https://doi.org/10.1145/3366702)
