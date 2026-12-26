@@ -2531,7 +2531,7 @@ url = "https://doi.org/10.1080/01621459.1981.10477598"
 kind = "theory+method"
 root = "Holland1981"
 status = "formalized"
-commit = "23a44ad8eef864afcda19e0c5610591f54a9fdcd"
+commit = "380750a76b13c4ade5ddaef50451abdf5eb9e56b"
 starred = true
 
 [[paper]]
