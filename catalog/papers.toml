@@ -2530,7 +2530,8 @@ title = "An Exponential Family of Probability Distributions for Directed Graphs"
 url = "https://doi.org/10.1080/01621459.1981.10477598"
 kind = "theory+method"
 root = "Holland1981"
-status = "todo"
+status = "formalized"
+commit = "23a44ad8eef864afcda19e0c5610591f54a9fdcd"
 starred = true
 
 [[paper]]

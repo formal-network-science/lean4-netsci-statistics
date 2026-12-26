@@ -33,9 +33,9 @@ its results are proved by the paper's own arguments, and an audit reports its er
 | [6. Bayesian consistency and posterior sampling](#6-bayesian-consistency-and-posterior-sampling) | 4 | 0 | 0 | 0 | 4 |
 | [7. Exact recovery and minimax error](#7-exact-recovery-and-minimax-error) | 45 | 1 | 0 | 3 | 41 |
 | [8. Hierarchical community recovery](#8-hierarchical-community-recovery) | 7 | 0 | 0 | 0 | 7 |
-| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 25 | 0 | 0 | 0 | 25 |
+| [9. Exponential random graphs and latent spaces](#9-exponential-random-graphs-and-latent-spaces) | 25 | 1 | 0 | 0 | 24 |
 | [10. Matching correlated networks](#10-matching-correlated-networks) | 20 | 0 | 0 | 0 | 20 |
-| **All** | **238** | **1** | **0** | **4** | **233** |
+| **All** | **238** | **2** | **0** | **4** | **232** |
 
 <!-- END catalog:summary -->
 
@@ -271,7 +271,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 9. Exponential random graphs and latent spaces
 
-- [ ] ★ Holland, Leinhardt (1981), [An Exponential Family of Probability Distributions for Directed Graphs](https://doi.org/10.1080/01621459.1981.10477598)
+- [x] ★ Holland, Leinhardt (1981), [An Exponential Family of Probability Distributions for Directed Graphs](https://doi.org/10.1080/01621459.1981.10477598): [lean4-holland1981](https://github.com/formal-network-science/lean4-holland1981)
 - [ ] Frank, Harary (1982), [Cluster Inference by using Transitivity Indices in Empirical Graphs](https://doi.org/10.1080/01621459.1982.10477895)
 - [ ] Frank, Strauss (1986), [Markov Graphs](https://doi.org/10.1080/01621459.1986.10478342)
 - [ ] Strauss (1986), [On a General Class of Models for Interaction](https://doi.org/10.1137/1028156)
